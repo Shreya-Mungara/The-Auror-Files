@@ -1,12 +1,11 @@
 "use client";
-export const dynamic = 'force-dynamic';
-import { useState, useEffect } from "react";
+import { Suspense, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Scroll, BookOpen, UserCheck, AlertTriangle, Newspaper, Loader2 } from "lucide-react";
 import { useSearchParams, useRouter } from "next/navigation";
 import { getPlayerClue, getPublicFiles, submitAccusation, revealPlayerAlibi } from "@/lib/api";
 
-export default function InvestigationPage() {
+function InvestigationContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const sessionId = searchParams.get("session") || "";
@@ -663,7 +662,7 @@ export default function InvestigationPage() {
         </motion.div>
       </div>
 
-      {/* HORIZONTAL RED BANNER FOR INCORRECT ANSWERS (Placed at root level so it persists) */}
+      {/* HORIZONTAL RED BANNER FOR INCORRECT ANSWERS */}
       {triviaErrorBanner && (
         <div className="fixed inset-x-0 top-1/3 z-[100] bg-red-950/95 border-y-4 border-red-500 py-6 px-8 text-center shadow-[0_0_50px_rgba(239,68,68,0.8)] animate-pulse pointer-events-none">
           <p className="text-sm font-bold uppercase tracking-widest text-red-200 font-sans">
@@ -697,7 +696,6 @@ export default function InvestigationPage() {
                       setPendingTargetLocation("");
                       
                       if (isClueTrivia) {
-                        // IT WAS THE CLUE BUBBLE: Fetch clue & update workstation by tier
                         try {
                           const clueRes = await fetch(`http://localhost:8000/api/game/${cleanSessionId}/room/solve-clue`, {
                             method: "POST",
@@ -721,7 +719,6 @@ export default function InvestigationPage() {
                           console.error("Clue sync error:", e);
                         }
                       } else {
-                        // IT WAS REGULAR ROOM TRAVEL: Only move the player!
                         await completeRoomTransition(target);
                       }
 
@@ -1063,5 +1060,20 @@ export default function InvestigationPage() {
       )}
 
     </main>
+  );
+}
+
+export default function InvestigationPage() {
+  return (
+    <Suspense 
+      fallback={
+        <main className="min-h-screen bg-[#05070a] text-[#d4d4d8] flex flex-col items-center justify-center font-serif">
+          <Loader2 className="w-8 h-8 animate-spin text-amber-400 mb-3" />
+          <p className="text-xs uppercase tracking-widest font-sans text-amber-300">Assembling Case Files from the Knowledge Graph...</p>
+        </main>
+      }
+    >
+      <InvestigationContent />
+    </Suspense>
   );
 }
