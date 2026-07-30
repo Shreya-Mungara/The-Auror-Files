@@ -1,0 +1,551 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "easy",
+      "question": "Which Hogwarts founder created the Chamber of Secrets?",
+      "options": [
+        "Godric Gryffindor",
+        "Salazar Slytherin",
+        "Rowena Ravenclaw",
+        "Helga Hufflepuff"
+      ],
+      "answer": "Salazar Slytherin"
+    },
+    {
+      "id": 2,
+      "difficulty": "easy",
+      "question": "Which magical creature can only be seen by someone who has witnessed and understood death?",
+      "options": [
+        "Hippogriff",
+        "Unicorn",
+        "Phoenix",
+        "Thestral"
+      ],
+      "answer": "Thestral"
+    },
+    {
+      "id": 3,
+      "difficulty": "easy",
+      "question": "What is the core of Harry Potter's wand?",
+      "options": [
+        "Dragon heartstring",
+        "Phoenix feather",
+        "Unicorn hair",
+        "Veela hair"
+      ],
+      "answer": "Phoenix feather"
+    },
+    {
+      "id": 4,
+      "difficulty": "medium",
+      "question": "Which spell is used to unlock doors?",
+      "options": [
+        "Colloportus",
+        "Alohomora",
+        "Finite Incantatem",
+        "Reparo"
+      ],
+      "answer": "Alohomora"
+    },
+    {
+      "id": 5,
+      "difficulty": "medium",
+      "question": "Which potion is known as 'Liquid Luck'?",
+      "options": [
+        "Veritaserum",
+        "Polyjuice Potion",
+        "Felix Felicis",
+        "Amortentia"
+      ],
+      "answer": "Felix Felicis"
+    },
+    {
+      "id": 6,
+      "difficulty": "medium",
+      "question": "Which Hogwarts house values wisdom and learning above all else?",
+      "options": [
+        "Hufflepuff",
+        "Ravenclaw",
+        "Slytherin",
+        "Gryffindor"
+      ],
+      "answer": "Ravenclaw"
+    },
+    {
+      "id": 7,
+      "difficulty": "medium",
+      "question": "What magical object stores and allows people to relive memories?",
+      "options": [
+        "Pensieve",
+        "Time-Turner",
+        "Remembrall",
+        "Sneakoscope"
+      ],
+      "answer": "Pensieve"
+    },
+    {
+      "id": 8,
+      "difficulty": "medium-hard",
+      "question": "Which magical creature is famous for stealing shiny objects?",
+      "options": [
+        "Bowtruckle",
+        "Niffler",
+        "Kneazle",
+        "Jarvey"
+      ],
+      "answer": "Niffler"
+    },
+    {
+      "id": 9,
+      "difficulty": "medium-hard",
+      "question": "What magical substance can instantly neutralize many poisons?",
+      "options": [
+        "Dittany",
+        "Bezoar",
+        "Mandrake",
+        "Gillyweed"
+      ],
+      "answer": "Bezoar"
+    },
+    {
+      "id": 10,
+      "difficulty": "medium-hard",
+      "question": "Which spell conjures the Dark Mark into the sky?",
+      "options": [
+        "Sectumsempra",
+        "Morsmordre",
+        "Confringo",
+        "Muffliato"
+      ],
+      "answer": "Morsmordre"
+    },
+    {
+      "id": 11,
+      "difficulty": "easy",
+      "question": "What position does Harry Potter play on the Gryffindor Quidditch team?",
+      "options": ["Keeper", "Beater", "Seeker", "Chaser"],
+      "answer": "Seeker"
+    },
+    {
+      "id": 12,
+      "difficulty": "easy",
+      "question": "Which magical object decides which Hogwarts house a student belongs to?",
+      "options": ["The Sorting Hat", "The Goblet of Fire", "The Mirror of Erised", "The Pensieve"],
+      "answer": "The Sorting Hat"
+    },
+    {
+      "id": 13,
+      "difficulty": "easy",
+      "question": "What is the name of Hagrid's giant three-headed dog?",
+      "options": ["Norbert", "Fang", "Fluffy", "Aragog"],
+      "answer": "Fluffy"
+    },
+    {
+      "id": 14,
+      "difficulty": "easy",
+      "question": "Which platform at King's Cross Station leads to the Hogwarts Express?",
+      "options": ["Platform 7¾", "Platform 9¾", "Platform 10¾", "Platform 11"],
+      "answer": "Platform 9¾"
+    },
+    {
+      "id": 15,
+      "difficulty": "easy",
+      "question": "Which prison holds the most dangerous witches and wizards?",
+      "options": ["Nurmengard", "Gringotts", "The Department of Mysteries", "Azkaban"],
+      "answer": "Azkaban"
+    },
+    {
+      "id": 16,
+      "difficulty": "medium",
+      "question": "What is the name of the wizarding village located near Hogwarts?",
+      "options": ["Godric's Hollow", "Ottery St Catchpole", "Hogsmeade", "Tinworth"],
+      "answer": "Hogsmeade"
+    },
+    {
+      "id": 17,
+      "difficulty": "medium",
+      "question": "Which magical object shows a person's deepest desire?",
+      "options": ["The Pensieve", "The Mirror of Erised", "The Marauder's Map", "The Veil"],
+      "answer": "The Mirror of Erised"
+    },
+    {
+      "id": 18,
+      "difficulty": "medium",
+      "question": "Which spell creates light at the tip of a wand?",
+      "options": ["Lumos", "Nox", "Incendio", "Revelio"],
+      "answer": "Lumos"
+    },
+    {
+      "id": 19,
+      "difficulty": "medium",
+      "question": "Which spell is used to repair broken objects?",
+      "options": ["Finite", "Reparo", "Accio", "Reducio"],
+      "answer": "Reparo"
+    },
+    {
+      "id": 20,
+      "difficulty": "medium",
+      "question": "Which magical bank is run by goblins?",
+      "options": ["Gringotts", "Flourish and Blotts", "Ollivanders", "Honeydukes"],
+      "answer": "Gringotts"
+    },
+    {
+      "id": 21,
+      "difficulty": "medium",
+      "question": "What is the name of the prison guards that once guarded Azkaban?",
+      "options": ["Inferi", "Acromantulas", "Dementors", "Giants"],
+      "answer": "Dementors"
+    },
+    {
+      "id": 22,
+      "difficulty": "medium",
+      "question": "Which spell summons an object to the caster?",
+      "options": ["Accio", "Depulso", "Wingardium Leviosa", "Levicorpus"],
+      "answer": "Accio"
+    },
+    {
+      "id": 23,
+      "difficulty": "medium",
+      "question": "Which magical creature delivers most wizarding mail?",
+      "options": ["Phoenixes", "Owls", "Ravens", "Pixies"],
+      "answer": "Owls"
+    },
+    {
+      "id": 24,
+      "difficulty": "medium-hard",
+      "question": "Which Hogwarts founder was especially known for valuing intelligence?",
+      "options": ["Godric Gryffindor", "Rowena Ravenclaw", "Helga Hufflepuff", "Salazar Slytherin"],
+      "answer": "Rowena Ravenclaw"
+    },
+    {
+      "id": 25,
+      "difficulty": "medium-hard",
+      "question": "What magical plant is known for strangling anyone who struggles against it?",
+      "options": ["Mandrake", "Venomous Tentacula", "Devil's Snare", "Whomping Willow"],
+      "answer": "Devil's Snare"
+    },
+    {
+      "id": 26,
+      "difficulty": "medium-hard",
+      "question": "Which spell is commonly used to stun an opponent without causing lasting harm?",
+      "options": ["Petrificus Totalus", "Expelliarmus", "Stupefy", "Reducto"],
+      "answer": "Stupefy"
+    },
+    {
+      "id": 27,
+      "difficulty": "medium-hard",
+      "question": "What magical object alerts its owner when someone nearby may be acting suspiciously?",
+      "options": ["Sneakoscope", "Remembrall", "Omnioculars", "Foe-Glass"],
+      "answer": "Sneakoscope"
+    },
+    {
+      "id": 28,
+      "difficulty": "medium-hard",
+      "question": "Which potion causes the drinker to tell the truth?",
+      "options": ["Veritaserum", "Felix Felicis", "Polyjuice Potion", "Draught of Living Death"],
+      "answer": "Veritaserum"
+    },
+    {
+      "id": 29,
+      "difficulty": "medium-hard",
+      "question": "Which Deathly Hallow makes its owner see the dead?",
+      "options": ["The Elder Wand", "The Resurrection Stone", "The Invisibility Cloak", "The Mirror of Erised"],
+      "answer": "The Resurrection Stone"
+    },
+    {
+      "id": 30,
+      "difficulty": "medium-hard",
+      "question": "Which branch of magic did Sybill Trelawney specialize in?",
+      "options": ["Herbology", "Care of Magical Creatures", "Ancient Runes", "Divination"],
+      "answer": "Divination"
+    },
+    {
+      "id": 31,
+      "difficulty": "hard",
+      "question": "Who was the Half-Blood Prince?",
+      "options": ["Tom Riddle", "Severus Snape", "Horace Slughorn", "Regulus Black"],
+      "answer": "Severus Snape"
+    },
+    {
+      "id": 32,
+      "difficulty": "hard",
+      "question": "What was the name of the house-elf belonging to the Black family?",
+      "options": ["Dobby", "Winky", "Kreacher", "Hokey"],
+      "answer": "Kreacher"
+    },
+    {
+      "id": 33,
+      "difficulty": "hard",
+      "question": "Which branch of magic studies the magical properties of numbers?",
+      "options": ["Ancient Runes", "Arithmancy", "Alchemy", "Astronomy"],
+      "answer": "Arithmancy"
+    },
+    {
+      "id": 34,
+      "difficulty": "hard",
+      "question": "What creature guards the entrance to the Gryffindor common room?",
+      "options": ["A gargoyle", "The Fat Lady", "Nearly Headless Nick", "A suit of armor"],
+      "answer": "The Fat Lady"
+    },
+    {
+      "id": 35,
+      "difficulty": "hard",
+      "question": "Who taught Care of Magical Creatures before Hagrid?",
+      "options": ["Professor Kettleburn", "Professor Grubbly-Plank", "Professor Merrythought", "Professor Sinistra"],
+      "answer": "Professor Kettleburn"
+    },
+    {
+      "id": 36,
+      "difficulty": "hard",
+      "question": "What is the incantation for the Shield Charm?",
+      "options": ["Protego", "Finite", "Repello", "Salvio"],
+      "answer": "Protego"
+    },
+    {
+      "id": 37,
+      "difficulty": "hard",
+      "question": "Which Deathly Hallow did Voldemort never realize Harry possessed?",
+      "options": ["The Elder Wand", "The Resurrection Stone", "The Invisibility Cloak", "All three"],
+      "answer": "The Invisibility Cloak"
+    },
+    {
+      "id": 38,
+      "difficulty": "hard",
+      "question": "Who founded the village of Hogsmeade?",
+      "options": ["Godric Gryffindor", "Hengist of Woodcroft", "Ignatia Wildsmith", "Bowman Wright"],
+      "answer": "Hengist of Woodcroft"
+    },
+    {
+      "id": 39,
+      "difficulty": "hard",
+      "question": "Which vault at Gringotts contained the Philosopher's Stone before it was moved to Hogwarts?",
+      "options": ["Vault 394", "Vault 687", "Vault 713", "Vault 711"],
+      "answer": "Vault 713"
+    },
+    {
+      "id": 40,
+      "difficulty": "hard",
+      "question": "What magical substance is capable of healing basilisk venom?",
+      "options": ["Essence of Dittany", "Phoenix tears", "Bezoar", "Unicorn blood"],
+      "answer": "Phoenix tears"
+    },
+
+    {
+      "id": 41,
+      "difficulty": "hard",
+      "question": "Which Hogwarts ghost is the only one known to have seen the Chamber of Secrets being opened?",
+      "options": ["The Bloody Baron", "Moaning Myrtle", "Nearly Headless Nick", "The Grey Lady"],
+      "answer": "Moaning Myrtle"
+    },
+    {
+      "id": 42,
+      "difficulty": "hard",
+      "question": "What form does Hermione Granger's Patronus take?",
+      "options": ["Otter", "Doe", "Cat", "Hare"],
+      "answer": "Otter"
+    },
+    {
+      "id": 43,
+      "difficulty": "hard",
+      "question": "Who created the Marauder's Map?",
+      "options": [
+        "James Potter, Sirius Black, Remus Lupin, and Peter Pettigrew",
+        "Fred and George Weasley",
+        "The Hogwarts Founders",
+        "The Order of the Phoenix"
+      ],
+      "answer": "James Potter, Sirius Black, Remus Lupin, and Peter Pettigrew"
+    },
+    {
+      "id": 44,
+      "difficulty": "hard",
+      "question": "What is the name of Voldemort's snake?",
+      "options": ["Nagini", "Basil", "Sly", "Naga"],
+      "answer": "Nagini"
+    },
+    {
+      "id": 45,
+      "difficulty": "hard",
+      "question": "Which spell is used to erase memories?",
+      "options": ["Confundo", "Obliviate", "Legilimens", "Imperio"],
+      "answer": "Obliviate"
+    },
+    {
+      "id": 46,
+      "difficulty": "hard",
+      "question": "Which magical creature can detect concealed gold?",
+      "options": ["Niffler", "Bowtruckle", "Jarvey", "Knarl"],
+      "answer": "Niffler"
+    },
+    {
+      "id": 47,
+      "difficulty": "hard",
+      "question": "Who owned the locket Horcrux before Dolores Umbridge?",
+      "options": ["Regulus Black", "Mundungus Fletcher", "Kreacher", "Sirius Black"],
+      "answer": "Mundungus Fletcher"
+    },
+    {
+      "id": 48,
+      "difficulty": "hard",
+      "question": "Which spell reveals human presence within a location?",
+      "options": ["Homenum Revelio", "Revelio", "Prior Incantato", "Specialis Revelio"],
+      "answer": "Homenum Revelio"
+    },
+    {
+      "id": 49,
+      "difficulty": "hard",
+      "question": "Which founder's ghost is known as the Grey Lady?",
+      "options": ["Helga Hufflepuff", "Rowena Ravenclaw", "Godric Gryffindor", "Salazar Slytherin"],
+      "answer": "Rowena Ravenclaw"
+    },
+    {
+      "id": 50,
+      "difficulty": "hard",
+      "question": "Who was the first owner of the Elder Wand?",
+      "options": ["Antioch Peverell", "Cadmus Peverell", "Ignotus Peverell", "Albus Dumbledore"],
+      "answer": "Antioch Peverell"
+    },
+
+    {
+      "id": 51,
+      "difficulty": "expert",
+      "question": "What was the name of Barty Crouch Jr.'s mother?",
+      "options": ["Mrs. Crouch", "Charlis Crouch", "Her name is never revealed", "Millicent Crouch"],
+      "answer": "Her name is never revealed"
+    },
+    {
+      "id": 52,
+      "difficulty": "expert",
+      "question": "Which Hogwarts founder's diadem became a Horcrux?",
+      "options": ["Rowena Ravenclaw", "Helga Hufflepuff", "Godric Gryffindor", "Salazar Slytherin"],
+      "answer": "Rowena Ravenclaw"
+    },
+    {
+      "id": 53,
+      "difficulty": "expert",
+      "question": "What creature pulled the Beauxbatons carriage to Hogwarts?",
+      "options": ["Abraxan horses", "Thestrals", "Winged Pegasi", "Hippogriffs"],
+      "answer": "Abraxan horses"
+    },
+    {
+      "id": 54,
+      "difficulty": "expert",
+      "question": "Who was the Hogwarts librarian during Harry's time at school?",
+      "options": ["Madam Pince", "Madam Hooch", "Professor Vector", "Madam Pomfrey"],
+      "answer": "Madam Pince"
+    },
+    {
+      "id": 55,
+      "difficulty": "expert",
+      "question": "Which spell is specifically used to lock doors magically?",
+      "options": ["Colloportus", "Alohomora", "Protego", "Repello"],
+      "answer": "Colloportus"
+    },
+    {
+      "id": 56,
+      "difficulty": "expert",
+      "question": "Who invented the Wolfsbane Potion?",
+      "options": ["Damocles Belby", "Horace Slughorn", "Libatius Borage", "Dilys Derwent"],
+      "answer": "Damocles Belby"
+    },
+    {
+      "id": 57,
+      "difficulty": "expert",
+      "question": "Which Hogwarts subject is taught by Professor Vector?",
+      "options": ["Arithmancy", "Ancient Runes", "Astronomy", "History of Magic"],
+      "answer": "Arithmancy"
+    },
+    {
+      "id": 58,
+      "difficulty": "expert",
+      "question": "Who was the original owner of Number 12, Grimmauld Place?",
+      "options": ["The Black family", "The Potter family", "The Gaunt family", "The Malfoy family"],
+      "answer": "The Black family"
+    },
+    {
+      "id": 59,
+      "difficulty": "expert",
+      "question": "What magical object detects concealed enemies rather than general dishonesty?",
+      "options": ["Sneakoscope", "Foe-Glass", "Remembrall", "Omnioculars"],
+      "answer": "Foe-Glass"
+    },
+    {
+      "id": 60,
+      "difficulty": "expert",
+      "question": "Which of these is NOT one of Gamp's Principal Exceptions to Elemental Transfiguration?",
+      "options": ["Food", "Love", "Money", "Life"],
+      "answer": "Money"
+    },
+    {
+      "id": 61,
+      "difficulty": "expert",
+      "question": "What is the core of Voldemort's wand?",
+      "options": ["Phoenix feather", "Dragon heartstring", "Unicorn hair", "Veela hair"],
+      "answer": "Phoenix feather"
+    },
+    {
+      "id": 62,
+      "difficulty": "expert",
+      "question": "Who was Headmaster immediately before Albus Dumbledore?",
+      "options": ["Armando Dippet", "Phineas Nigellus Black", "Dilys Derwent", "Everard"],
+      "answer": "Armando Dippet"
+    },
+    {
+      "id": 63,
+      "difficulty": "expert",
+      "question": "What was the name of Sirius Black's younger brother?",
+      "options": ["Orion", "Regulus", "Cygnus", "Arcturus"],
+      "answer": "Regulus"
+    },
+    {
+      "id": 64,
+      "difficulty": "expert",
+      "question": "Who brewed the first successful batch of Polyjuice Potion seen in the series?",
+      "options": ["Hermione Granger", "Severus Snape", "Barty Crouch Jr.", "Horace Slughorn"],
+      "answer": "Hermione Granger"
+    },
+    {
+      "id": 65,
+      "difficulty": "expert",
+      "question": "Which branch of the Ministry houses the Hall of Prophecy?",
+      "options": ["Department of Mysteries", "Magical Law Enforcement", "International Magical Cooperation", "Magical Accidents and Catastrophes"],
+      "answer": "Department of Mysteries"
+    },
+    {
+      "id": 66,
+      "difficulty": "expert",
+      "question": "What form does Kingsley Shacklebolt's Patronus take?",
+      "options": ["Lynx", "Stag", "Wolf", "Eagle"],
+      "answer": "Lynx"
+    },
+    {
+      "id": 67,
+      "difficulty": "expert",
+      "question": "Which Weasley twin lost an ear during the Battle of the Seven Potters?",
+      "options": ["Fred", "George", "Both", "Neither"],
+      "answer": "George"
+    },
+    {
+      "id": 68,
+      "difficulty": "expert",
+      "question": "Who was the ghost of Ravenclaw House?",
+      "options": ["The Grey Lady", "The Fat Friar", "The Bloody Baron", "Nearly Headless Nick"],
+      "answer": "The Grey Lady"
+    },
+    {
+      "id": 69,
+      "difficulty": "expert",
+      "question": "What magical plant's cry can be fatal to anyone who hears it unprotected?",
+      "options": ["Mandrake", "Devil's Snare", "Venomous Tentacula", "Whomping Willow"],
+      "answer": "Mandrake"
+    },
+    {
+      "id": 70,
+      "difficulty": "expert",
+      "question": "Which magical creature is traditionally used to pull the carriages at Hogwarts?",
+      "options": ["Thestrals", "Abraxan horses", "Unicorns", "Hippogriffs"],
+      "answer": "Thestrals"
+    }
+  ]
+}

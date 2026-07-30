@@ -1,0 +1,1311 @@
+[
+  {
+    "id": "incendio",
+    "name": "Incendio",
+    "category": "spell",
+
+    "identification": {
+      "color": "Bright orange"
+    },
+
+    "regular": {
+      "overview": [
+        "Produces magical fire from the caster's wand.",
+        "Can ignite flammable objects or create controlled flames.",
+        "Fire intensity depends on the caster's skill and intent."
+      ],
+      "observable_signs": [
+        "Fresh flames appearing without an obvious ignition source.",
+        "Scorch marks radiating outward from the point of impact.",
+        "Rapid ignition of nearby combustible materials."
+      ],
+      "common_uses": [
+        "Lighting fires.",
+        "Starting fireplaces or campfires.",
+        "Burning obstacles or creating distractions."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Produces magical burn patterns that often begin at a single impact point.",
+        "Residual magical energy may linger around recently ignited surfaces.",
+        "Objects burned with Incendio may ignite faster than expected under magical examination."
+      ],
+      "distinguishing_features": [
+        "Creates fire without an explosive shockwave.",
+        "Usually causes cleaner ignition than Confringo.",
+        "Less structural damage than Reducto."
+      ],
+      "environmental_effects": [
+        "Fire spreads naturally once created.",
+        "Strong winds may accelerate spread but do not alter magical origin.",
+        "Rain weakens resulting flames but not the initial ignition."
+      ],
+      "limitations": [
+        "Cannot burn materials protected by sufficient magical fire resistance.",
+        "Effectiveness decreases underwater.",
+        "Requires line of effect to the target."
+      ],
+      "investigator_notes": [
+        "Often mistaken for accidental fires.",
+        "Search for magical ignition points before assuming mundane causes."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Burn marks",
+        "Ash",
+        "Smoke residue",
+        "Heat damage"
+      ],
+      "evidence_destroyed": [
+        "Paper",
+        "Organic evidence",
+        "Minor biological traces"
+      ],
+      "counter_spells": [
+        "Aguamenti",
+        "Finite Incantatem"
+      ],
+      "related_entities": [
+        "fire"
+      ],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "High",
+      "danger_level": 3,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "confringo",
+    "name": "Confringo",
+    "category": "spell",
+
+    "identification": {
+      "color": "Bright blue"
+    },
+
+    "regular": {
+      "overview": [
+        "Produces an explosive blast on impact.",
+        "Often causes both fire and structural damage.",
+        "Designed primarily for destruction."
+      ],
+      "observable_signs": [
+        "Explosion centered on the impact point.",
+        "Fragments scattered over a wide area.",
+        "Burning debris surrounding the blast."
+      ],
+      "common_uses": [
+        "Destroying obstacles.",
+        "Combat.",
+        "Demolishing magical barriers."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Blast center usually contains the highest magical residue concentration.",
+        "Debris follows outward radial distribution.",
+        "Often leaves both explosive fractures and burn damage."
+      ],
+      "distinguishing_features": [
+        "Unlike Incendio, damage is explosive before ignition.",
+        "Creates wider debris fields than Reducto.",
+        "Heat damage is secondary to blast force."
+      ],
+      "environmental_effects": [
+        "Loose debris may become secondary hazards.",
+        "Can trigger fires in enclosed spaces.",
+        "Shockwave strength varies with object density."
+      ],
+      "limitations": [
+        "Reduced effectiveness against heavily enchanted structures.",
+        "May endanger the caster in confined areas."
+      ],
+      "investigator_notes": [
+        "Examine fragment direction to locate the true blast origin.",
+        "Secondary fires can obscure primary evidence."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Explosion crater",
+        "Burn marks",
+        "Debris",
+        "Fractured stone"
+      ],
+      "evidence_destroyed": [
+        "Furniture",
+        "Fragile evidence",
+        "Documents"
+      ],
+      "counter_spells": [
+        "Protego"
+      ],
+      "related_entities": [
+        "fire"
+      ],
+      "rarity": "Uncommon",
+      "noise": "High",
+      "light": "High",
+      "danger_level": 5,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "reparo",
+    "name": "Reparo",
+    "category": "spell",
+
+    "identification": {
+      "color": "Soft blue-white"
+    },
+
+    "regular": {
+      "overview": [
+        "Repairs damaged objects.",
+        "Restores many broken items to their previous condition.",
+        "Cannot restore everything perfectly."
+      ],
+      "observable_signs": [
+        "Broken pieces rapidly reassemble.",
+        "Cracks disappear.",
+        "Objects return to usable condition."
+      ],
+      "common_uses": [
+        "Repairing household items.",
+        "Fixing equipment.",
+        "Restoring damaged property."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Tiny traces of magical repair energy often remain along repaired fractures.",
+        "Some microscopic imperfections may survive restoration.",
+        "Repeated repairs leave layered magical residue."
+      ],
+      "distinguishing_features": [
+        "Repairs existing material rather than replacing it.",
+        "Cannot reverse fire or complete disintegration."
+      ],
+      "environmental_effects": [
+        "No lasting environmental impact.",
+        "Does not remove unrelated contaminants."
+      ],
+      "limitations": [
+        "Cannot restore sufficiently destroyed objects.",
+        "Fails on certain cursed or magically resistant items."
+      ],
+      "investigator_notes": [
+        "A repaired object may conceal previous damage.",
+        "Always inspect repaired surfaces for hidden fractures."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Repair residue"
+      ],
+      "evidence_destroyed": [
+        "Visible cracks"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "alohomora",
+    "name": "Alohomora",
+    "category": "spell",
+
+    "identification": {
+      "color": "Soft gold"
+    },
+
+    "regular": {
+      "overview": [
+        "Unlocks many locked doors, chests and containers.",
+        "One of the most widely taught utility charms."
+      ],
+      "observable_signs": [
+        "Lock disengages without physical damage.",
+        "Audible click as the mechanism releases."
+      ],
+      "common_uses": [
+        "Opening locked doors.",
+        "Accessing containers.",
+        "Emergency entry."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves faint magical residue concentrated within the locking mechanism.",
+        "No signs of forced entry are normally present."
+      ],
+      "distinguishing_features": [
+        "Unlike physical lock-picking, internal mechanisms remain intact.",
+        "Differs from breaking charms by preserving the lock."
+      ],
+      "environmental_effects": [
+        "No environmental effects."
+      ],
+      "limitations": [
+        "Fails against sufficiently powerful magical locking enchantments.",
+        "Cannot bypass every enchanted security system."
+      ],
+      "investigator_notes": [
+        "Absence of forced entry does not imply a key was used.",
+        "Always examine locks for magical residue."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual unlocking magic"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [
+        "Colloportus"
+      ],
+      "related_entities": [
+        "locked_door"
+      ],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Low",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "colloportus",
+    "name": "Colloportus",
+    "category": "spell",
+
+    "identification": {
+      "color": "Silver"
+    },
+
+    "regular": {
+      "overview": [
+        "Magically seals doors and entrances.",
+        "Prevents ordinary opening attempts."
+      ],
+      "observable_signs": [
+        "Door refuses to open.",
+        "Lock becomes magically reinforced."
+      ],
+      "common_uses": [
+        "Securing rooms.",
+        "Preventing pursuit.",
+        "Protecting valuables."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Magical seal concentrates around hinges and locking mechanisms.",
+        "Residual sealing energy may persist for several hours."
+      ],
+      "distinguishing_features": [
+        "Does not physically alter the door.",
+        "Differs from physical barricades by relying entirely on enchantment."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Can be overcome by stronger unlocking magic.",
+        "Cannot reinforce damaged doors indefinitely."
+      ],
+      "investigator_notes": [
+        "A magically sealed room is not necessarily inaccessible to every wizard."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Magical seal residue"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [
+        "Alohomora"
+      ],
+      "related_entities": [
+        "locked_door"
+      ],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Low",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "accio",
+    "name": "Accio",
+    "category": "spell",
+
+    "identification": {
+      "color": "Pale blue"
+    },
+
+    "regular": {
+      "overview": [
+        "Summons an object to the caster.",
+        "Only works on reachable targets."
+      ],
+      "observable_signs": [
+        "Target accelerates toward the caster.",
+        "Objects may knock aside obstacles during flight."
+      ],
+      "common_uses": [
+        "Retrieving distant objects.",
+        "Searching.",
+        "Convenience."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Flight path can often be reconstructed from displaced objects.",
+        "Minor magical residue may remain where the object originated."
+      ],
+      "distinguishing_features": [
+        "Moves existing objects instead of levitating them freely.",
+        "Direction always favors the caster."
+      ],
+      "environmental_effects": [
+        "Can disturb dust and loose debris.",
+        "May damage fragile objects during rapid travel."
+      ],
+      "limitations": [
+        "Cannot summon sufficiently protected or anchored objects.",
+        "Distance and obstacles reduce reliability."
+      ],
+      "investigator_notes": [
+        "Missing evidence may have been magically removed rather than stolen physically."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Displaced objects",
+        "Flight path disturbance"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "revelio",
+    "name": "Revelio",
+    "category": "spell",
+
+    "identification": {
+      "color": "Golden"
+    },
+
+    "regular": {
+      "overview": [
+        "Reveals hidden magical objects, enchantments or information.",
+        "Commonly used during magical investigations."
+      ],
+      "observable_signs": [
+        "Hidden enchantments briefly shimmer.",
+        "Invisible magical features become visible."
+      ],
+      "common_uses": [
+        "Searching rooms.",
+        "Detecting hidden magic.",
+        "Locating concealed objects."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "May briefly intensify existing magical traces.",
+        "Can expose concealed evidence without disturbing it."
+      ],
+      "distinguishing_features": [
+        "Reveals rather than alters magical effects.",
+        "Produces no direct physical changes."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Cannot reveal every concealment spell.",
+        "Powerful enchantments may resist detection."
+      ],
+      "investigator_notes": [
+        "Often used before collecting evidence to avoid overlooking concealed clues."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Revealed magical traces"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "wingardium_leviosa",
+    "name": "Wingardium Leviosa",
+    "category": "spell",
+
+    "identification": {
+      "color": "White"
+    },
+
+    "regular": {
+      "overview": [
+        "Causes objects to levitate.",
+        "Allows controlled movement through the air."
+      ],
+      "observable_signs": [
+        "Object rises smoothly without visible support.",
+        "Movement follows the caster's wand motions."
+      ],
+      "common_uses": [
+        "Moving heavy objects.",
+        "Transportation.",
+        "Classroom practice."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Objects leave no drag marks despite relocation.",
+        "Minor magical residue may remain on recently levitated items."
+      ],
+      "distinguishing_features": [
+        "Unlike Accio, objects need not move toward the caster.",
+        "Provides continuous controlled movement."
+      ],
+      "environmental_effects": [
+        "Loose dust beneath the object often remains undisturbed.",
+        "Can accidentally disturb hanging objects nearby."
+      ],
+      "limitations": [
+        "Requires sustained concentration for precise control.",
+        "Very heavy objects demand considerable magical skill."
+      ],
+      "investigator_notes": [
+        "An object found in an inaccessible position may have been levitated rather than carried."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Object displacement",
+        "Residual levitation magic"
+      ],
+      "evidence_destroyed": [
+        "Footprints that would otherwise exist from manual transport"
+      ],
+      "counter_spells": [
+        "Finite Incantatem"
+      ],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+  {
+    "id": "muffliato",
+    "name": "Muffliato",
+    "category": "spell",
+
+    "identification": {
+      "color": "Soft purple"
+    },
+
+    "regular": {
+      "overview": [
+        "Fills the ears of nearby people with an indistinct buzzing sound.",
+        "Prevents conversations from being overheard."
+      ],
+      "observable_signs": [
+        "Nearby individuals become unable to hear conversations clearly.",
+        "Subjects may appear distracted or repeatedly rub their ears."
+      ],
+      "common_uses": [
+        "Private conversations.",
+        "Secret meetings.",
+        "Concealing discussions."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves faint auditory magical residue within the affected area.",
+        "Affected individuals often report identical auditory distortions."
+      ],
+      "distinguishing_features": [
+        "Blocks hearing without affecting vision.",
+        "Does not physically alter the surrounding environment."
+      ],
+      "environmental_effects": [
+        "Most effective in enclosed spaces.",
+        "Large open areas reduce its effective coverage."
+      ],
+      "limitations": [
+        "Only interferes with hearing.",
+        "Powerful counter-magic can remove the effect."
+      ],
+      "investigator_notes": [
+        "Witnesses claiming they 'couldn't quite hear' may have unknowingly been affected."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual auditory magic"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [
+        "Finite Incantatem"
+      ],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Low",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "confundo",
+    "name": "Confundo",
+    "category": "spell",
+
+    "identification": {
+      "color": "Pale yellow"
+    },
+
+    "regular": {
+      "overview": [
+        "Confuses the target's thoughts and judgment.",
+        "Often causes poor decisions or memory lapses."
+      ],
+      "observable_signs": [
+        "Disorientation.",
+        "Contradictory statements.",
+        "Poor decision making."
+      ],
+      "common_uses": [
+        "Escaping pursuit.",
+        "Manipulating witnesses.",
+        "Competitive cheating."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Victims frequently retain fragmented memories.",
+        "Residual mental magic may linger briefly around the victim."
+      ],
+      "distinguishing_features": [
+        "Unlike Obliviate, memories remain but become unreliable.",
+        "Effects diminish naturally over time."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Highly intelligent or magically resistant targets may recover quickly.",
+        "Does not create new memories."
+      ],
+      "investigator_notes": [
+        "Inconsistent witness testimony may indicate magical confusion rather than deception."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Mental magical residue"
+      ],
+      "evidence_destroyed": [
+        "Reliable eyewitness testimony"
+      ],
+      "counter_spells": [
+        "Finite Incantatem"
+      ],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 3,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "obliviate",
+    "name": "Obliviate",
+    "category": "spell",
+
+    "identification": {
+      "color": "Silver-white"
+    },
+
+    "regular": {
+      "overview": [
+        "Erases or modifies memories.",
+        "Widely used by trained Ministry personnel."
+      ],
+      "observable_signs": [
+        "Memory gaps.",
+        "Victim struggles to recall specific events.",
+        "Confusion regarding recent experiences."
+      ],
+      "common_uses": [
+        "Maintaining magical secrecy.",
+        "Removing traumatic memories.",
+        "Covering magical incidents."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Memory gaps usually have unusually sharp boundaries.",
+        "Powerful castings leave lingering magical traces around the victim."
+      ],
+      "distinguishing_features": [
+        "Unlike Confundo, memories are removed or rewritten.",
+        "Recovery is often impossible without exceptional intervention."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Can permanently damage memory if performed incorrectly.",
+        "Exceptionally powerful minds may resist partial modification."
+      ],
+      "investigator_notes": [
+        "Sudden collective memory loss among witnesses should immediately raise suspicion."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual memory magic"
+      ],
+      "evidence_destroyed": [
+        "Eyewitness recollection"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 4,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "homenum_revelio",
+    "name": "Homenum Revelio",
+    "category": "spell",
+
+    "identification": {
+      "color": "Bright blue"
+    },
+
+    "regular": {
+      "overview": [
+        "Detects the presence of nearby humans.",
+        "Useful when searching enclosed areas."
+      ],
+      "observable_signs": [
+        "Caster senses nearby human presence.",
+        "No visible effect on detected individuals."
+      ],
+      "common_uses": [
+        "Searching buildings.",
+        "Checking for hidden occupants.",
+        "Security."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves only faint magical traces around the caster.",
+        "Does not disturb evidence at the scene."
+      ],
+      "distinguishing_features": [
+        "Detects humans rather than revealing specific identities.",
+        "Cannot identify exact appearance or intent."
+      ],
+      "environmental_effects": [
+        "Dense magical shielding may interfere with results."
+      ],
+      "limitations": [
+        "Fails against sufficiently advanced concealment.",
+        "Does not detect non-human magical creatures."
+      ],
+      "investigator_notes": [
+        "Useful for clearing crime scenes before beginning evidence collection."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "disillusionment_charm",
+    "name": "Disillusionment Charm",
+    "category": "spell",
+
+    "identification": {
+      "color": "Transparent shimmer"
+    },
+
+    "regular": {
+      "overview": [
+        "Camouflages the target by blending it into its surroundings.",
+        "Does not provide true invisibility."
+      ],
+      "observable_signs": [
+        "Surface appears to ripple before blending into the environment.",
+        "Subtle distortions may remain while moving."
+      ],
+      "common_uses": [
+        "Stealth.",
+        "Observation.",
+        "Avoiding detection."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Movement may disturb dust, water or loose debris.",
+        "Residual camouflage magic often clings to recently enchanted surfaces."
+      ],
+      "distinguishing_features": [
+        "Unlike an Invisibility Cloak, visual distortion remains detectable on close inspection.",
+        "Does not hide sounds or smells."
+      ],
+      "environmental_effects": [
+        "Rain, smoke and dust make concealed targets easier to notice."
+      ],
+      "limitations": [
+        "Rapid movement reduces effectiveness.",
+        "Powerful revealing magic can expose the target."
+      ],
+      "investigator_notes": [
+        "Look for indirect evidence rather than visual confirmation."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual concealment magic"
+      ],
+      "evidence_destroyed": [
+        "Direct visual observation"
+      ],
+      "counter_spells": [
+        "Revelio"
+      ],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Low",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "protego",
+    "name": "Protego",
+    "category": "spell",
+
+    "identification": {
+      "color": "Blue-white"
+    },
+
+    "regular": {
+      "overview": [
+        "Creates a magical shield that blocks or deflects spells.",
+        "One of the most common defensive charms."
+      ],
+      "observable_signs": [
+        "Brief translucent barrier appears.",
+        "Incoming spells rebound or dissipate."
+      ],
+      "common_uses": [
+        "Self-defense.",
+        "Protecting others.",
+        "Blocking magical attacks."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Blocked spells often leave magical residue on the shield's impact point.",
+        "Repeated impacts strengthen detectable magical signatures."
+      ],
+      "distinguishing_features": [
+        "Creates temporary magical protection rather than a permanent barrier.",
+        "Strength depends heavily on the caster."
+      ],
+      "environmental_effects": [
+        "Reflected spells may create secondary damage elsewhere."
+      ],
+      "limitations": [
+        "Cannot block every spell.",
+        "Sustained attacks eventually overwhelm weaker shields."
+      ],
+      "investigator_notes": [
+        "Impact residue can reveal both the defending and attacking spells."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Shield residue",
+        "Spell impact traces"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Medium",
+      "light": "High",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+  {
+    "id": "reducto",
+    "name": "Reducto",
+    "category": "spell",
+
+    "identification": {
+      "color": "Bright red"
+    },
+
+    "regular": {
+      "overview": [
+        "Blasts apart or destroys solid objects.",
+        "Commonly used to clear obstacles or disable structures."
+      ],
+      "observable_signs": [
+        "Objects shatter violently on impact.",
+        "Fragments scatter from the point of contact."
+      ],
+      "common_uses": [
+        "Destroying barriers.",
+        "Combat.",
+        "Demolishing objects."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Creates a concentrated impact point with debris radiating outward.",
+        "Residual destructive magic lingers briefly on fractured surfaces."
+      ],
+      "distinguishing_features": [
+        "Unlike Confringo, produces destruction without causing fire.",
+        "Damage is focused rather than explosive."
+      ],
+      "environmental_effects": [
+        "Creates airborne dust and debris.",
+        "May destabilize surrounding structures."
+      ],
+      "limitations": [
+        "Less effective against heavily enchanted objects.",
+        "Cannot disintegrate every magical material."
+      ],
+      "investigator_notes": [
+        "Fragment direction helps determine the original point of impact."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Broken fragments",
+        "Impact residue",
+        "Dust"
+      ],
+      "evidence_destroyed": [
+        "Fragile evidence"
+      ],
+      "counter_spells": [
+        "Protego"
+      ],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "High",
+      "light": "High",
+      "danger_level": 4,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "diffindo",
+    "name": "Diffindo",
+    "category": "spell",
+
+    "identification": {
+      "color": "Silver-white"
+    },
+
+    "regular": {
+      "overview": [
+        "Cuts objects with magical precision.",
+        "Often used where physical blades are impractical."
+      ],
+      "observable_signs": [
+        "Clean cuts appear instantly.",
+        "Little or no crushing damage is present."
+      ],
+      "common_uses": [
+        "Cutting rope or fabric.",
+        "Opening packages.",
+        "Precision work."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves unnaturally smooth cut surfaces.",
+        "Magical residue concentrates along the cut edges."
+      ],
+      "distinguishing_features": [
+        "Produces cleaner cuts than ordinary blades.",
+        "Usually lacks tool marks associated with physical weapons."
+      ],
+      "environmental_effects": [
+        "No significant environmental impact."
+      ],
+      "limitations": [
+        "Requires a clear line of effect.",
+        "Some enchanted materials resist cutting."
+      ],
+      "investigator_notes": [
+        "Magically cut restraints can easily be mistaken for knife cuts without magical examination."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Magically cut surfaces",
+        "Residual cutting magic"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 3,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "arresto_momentum",
+    "name": "Arresto Momentum",
+    "category": "spell",
+
+    "identification": {
+      "color": "Soft blue"
+    },
+
+    "regular": {
+      "overview": [
+        "Gradually slows the movement of an object or person.",
+        "Often used to prevent injuries from falls."
+      ],
+      "observable_signs": [
+        "Rapid movement suddenly becomes smooth and controlled.",
+        "Falling objects decelerate before impact."
+      ],
+      "common_uses": [
+        "Breaking falls.",
+        "Preventing collisions.",
+        "Handling fragile objects."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Minimal impact damage despite evidence of a significant fall.",
+        "Residual slowing magic may persist around the landing site."
+      ],
+      "distinguishing_features": [
+        "Reduces momentum rather than stopping movement instantly.",
+        "Does not immobilize the target."
+      ],
+      "environmental_effects": [
+        "Reduces secondary impact damage."
+      ],
+      "limitations": [
+        "Cannot completely negate extremely large forces.",
+        "Timing is critical."
+      ],
+      "investigator_notes": [
+        "Unexpectedly intact objects beneath great heights may indicate magical intervention."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual slowing magic"
+      ],
+      "evidence_destroyed": [
+        "Expected impact evidence"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "finite_incantatem",
+    "name": "Finite Incantatem",
+    "category": "spell",
+
+    "identification": {
+      "color": "White"
+    },
+
+    "regular": {
+      "overview": [
+        "Ends or suppresses many ongoing magical effects.",
+        "Frequently used after accidental or unwanted spellcasting."
+      ],
+      "observable_signs": [
+        "Existing magical effects abruptly cease.",
+        "Temporary enchantments fade away."
+      ],
+      "common_uses": [
+        "Removing spell effects.",
+        "Cleaning up magical accidents.",
+        "Neutralizing minor enchantments."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Often erases weaker magical traces while leaving stronger residue behind.",
+        "Can interrupt ongoing magical reactions."
+      ],
+      "distinguishing_features": [
+        "Suppresses existing magic rather than creating new effects.",
+        "Does not permanently remove every enchantment."
+      ],
+      "environmental_effects": [
+        "May unintentionally disable beneficial magic."
+      ],
+      "limitations": [
+        "Ineffective against many powerful or permanent enchantments.",
+        "Success depends on the original spell."
+      ],
+      "investigator_notes": [
+        "A suspicious lack of magical residue can itself indicate that Finite Incantatem was cast."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual cancellation magic"
+      ],
+      "evidence_destroyed": [
+        "Weak magical traces"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "Medium",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "portus",
+    "name": "Portus",
+    "category": "spell",
+
+    "identification": {
+      "color": "Electric blue"
+    },
+
+    "regular": {
+      "overview": [
+        "Transforms an object into a Portkey.",
+        "Allows magical transportation to a predetermined destination."
+      ],
+      "observable_signs": [
+        "Target object briefly glows.",
+        "Activated users disappear instantly."
+      ],
+      "common_uses": [
+        "Long-distance travel.",
+        "Emergency evacuation.",
+        "Official Ministry transportation."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual transportation magic lingers on recently activated Portkeys.",
+        "Activation sites often retain concentrated magical signatures."
+      ],
+      "distinguishing_features": [
+        "Requires a physical object as an anchor.",
+        "Unlike Apparition, leaves evidence on the transported object."
+      ],
+      "environmental_effects": [
+        "None beyond transportation."
+      ],
+      "limitations": [
+        "Destination must be predetermined.",
+        "Creation is regulated by the Ministry."
+      ],
+      "investigator_notes": [
+        "An ordinary household object may conceal evidence of magical transport."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Transportation residue",
+        "Activated Portkey"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Low",
+      "light": "High",
+      "danger_level": 3,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "imperio",
+    "name": "Imperio",
+    "category": "spell",
+
+    "identification": {
+      "color": "Brilliant green"
+    },
+
+    "regular": {
+      "overview": [
+        "Places the victim under the caster's complete control.",
+        "One of the three Unforgivable Curses."
+      ],
+      "observable_signs": [
+        "Victim displays unnatural obedience.",
+        "Facial expression often becomes distant or vacant.",
+        "Actions may appear mechanical."
+      ],
+      "common_uses": [
+        "Coercion.",
+        "Forced criminal activity.",
+        "Manipulation of victims."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Victims frequently report fragmented or absent memories after the curse ends.",
+        "Strong magical residue may remain around the victim shortly after release."
+      ],
+      "distinguishing_features": [
+        "Unlike Confundo, the victim retains little independent decision-making.",
+        "Actions performed under Imperius often conflict with the victim's normal behavior."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Exceptionally strong-willed individuals may partially resist.",
+        "Continuous control demands concentration."
+      ],
+      "investigator_notes": [
+        "Do not assume apparent cooperation implies intent. Behavioral inconsistencies and memory gaps should be investigated before assigning responsibility."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual mind-control magic"
+      ],
+      "evidence_destroyed": [
+        "Reliable witness testimony"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Very Rare",
+      "noise": "Low",
+      "light": "High",
+      "danger_level": 5,
+      "ministry_classification": "Unforgivable Curse"
+    }
+  }
+]

@@ -1,0 +1,2377 @@
+[
+  {
+    "id": "lacewing_flies",
+    "name": "Lacewing Flies",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Pale green",
+      "odor": "Light grassy scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A common magical potion ingredient typically dried before use.",
+        "Frequently used in advanced transformation potions."
+      ],
+      "observable_signs": [
+        "Dried translucent wings.",
+        "Crushed insect fragments.",
+        "Fine green powder after processing."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion.",
+        "Advanced potion-making."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Wing fragments retain faint magical residue after drying.",
+        "Microscopic wing veins distinguish genuine specimens from common flies."
+      ],
+      "distinguishing_features": [
+        "Usually stored in dried form.",
+        "Extremely delicate wings."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Degrades when improperly stored.",
+        "Less effective if not fully dried."
+      ],
+      "investigator_notes": [
+        "Finding dried Lacewing Fly remains may indicate recent advanced potion brewing."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "leeches",
+    "name": "Leeches",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Dark brown",
+      "odor": "Mud and stagnant water"
+    },
+
+    "regular": {
+      "overview": [
+        "Magical leeches commonly used in potion brewing.",
+        "Collected from freshwater habitats."
+      ],
+      "observable_signs": [
+        "Slimy preserved specimens.",
+        "Moist storage containers."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion.",
+        "Various medicinal potions."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Preservative solution often remains inside storage jars.",
+        "Residual mucus can identify recent handling."
+      ],
+      "distinguishing_features": [
+        "Magical varieties survive longer in preservation.",
+        "Often transported in damp containers."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Spoils rapidly without moisture."
+      ],
+      "investigator_notes": [
+        "Recently discarded leeches may indicate nearby potion preparation."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "powdered_bicorn_horn",
+    "name": "Powdered Bicorn Horn",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Off-white",
+      "odor": "Dry mineral scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Finely ground horn harvested from a Bicorn.",
+        "A rare ingredient used in advanced transformation potions."
+      ],
+      "observable_signs": [
+        "Fine ivory-colored powder.",
+        "Often stored in sealed containers."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Particles fluoresce faintly under magical examination.",
+        "Crystal structure differs from ordinary bone powder."
+      ],
+      "distinguishing_features": [
+        "Extremely fine texture.",
+        "High magical concentration."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Rare and expensive.",
+        "Moisture causes clumping."
+      ],
+      "investigator_notes": [
+        "Loose traces of Bicorn Horn often point toward illegal or tightly regulated brewing."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "Faint shimmer",
+      "danger_level": 2,
+      "ministry_classification": "Restricted Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "boomslang_skin",
+    "name": "Boomslang Skin",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Dark olive",
+      "odor": "Dry reptilian musk"
+    },
+
+    "regular": {
+      "overview": [
+        "Shed skin from a magical Boomslang snake.",
+        "An essential ingredient in transformation potions."
+      ],
+      "observable_signs": [
+        "Thin translucent scales.",
+        "Flexible dried skin."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Scale patterns uniquely identify Boomslang skin.",
+        "Freshly shed skin retains stronger magical signatures."
+      ],
+      "distinguishing_features": [
+        "Naturally translucent.",
+        "Can be preserved for extended periods."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Difficult to obtain legally."
+      ],
+      "investigator_notes": [
+        "Fragments caught in brewing equipment often survive long after the potion is finished."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Restricted Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "mistletoe_berries",
+    "name": "Mistletoe Berries",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Pearly white",
+      "odor": "Sweet earthy aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "Magical berries harvested from enchanted mistletoe.",
+        "Used in several memory-related potions."
+      ],
+      "observable_signs": [
+        "Small translucent white berries.",
+        "Sticky juice when crushed."
+      ],
+      "common_uses": [
+        "Brewing Forgetfulness Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Berry juice leaves pale crystalline residue after drying.",
+        "Seeds remain identifiable after crushing."
+      ],
+      "distinguishing_features": [
+        "Naturally sticky outer coating.",
+        "Retains magical potency even after drying."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Spoils quickly after harvesting."
+      ],
+      "investigator_notes": [
+        "Crushed berry residue may indicate recent preparation of memory-altering potions."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "forgetfulness_potion"
+      ],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Soft pearly shimmer",
+      "danger_level": 2,
+      "ministry_classification": "Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "bezoar",
+    "name": "Bezoar",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Dark gray",
+      "odor": "Mineral earthy scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A stone taken from the stomach of certain magical goats.",
+        "Highly valued for its antidotal properties."
+      ],
+      "observable_signs": [
+        "Smooth rounded stone.",
+        "Dense mineral texture."
+      ],
+      "common_uses": [
+        "Brewing Antidote to Common Poisons.",
+        "Emergency poison treatment."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Surface retains traces of absorbed toxins.",
+        "Microscopic mineral patterns distinguish genuine Bezoars from ordinary stones."
+      ],
+      "distinguishing_features": [
+        "Naturally formed rather than carved.",
+        "Remarkably resistant to magical corrosion."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Effective against many—but not all—poisons.",
+        "Rare and expensive."
+      ],
+      "investigator_notes": [
+        "Finding a recently used Bezoar should prompt investigators to search for evidence of poisoning."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "antidote_to_common_poisons"
+      ],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Ingredient"
+    }
+  },
+
+  {
+    "id": "pepper_extract",
+    "name": "Pepper Extract",
+    "category": "ingredient",
+
+    "identification": {
+      "color": "Bright orange-red",
+      "odor": "Strong peppery aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "A concentrated magical pepper extract with powerful warming properties.",
+        "Frequently used in restorative and cold-curing potions."
+      ],
+      "observable_signs": [
+        "Oily orange liquid.",
+        "Strong irritating vapors."
+      ],
+      "common_uses": [
+        "Brewing Pepperup Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves orange oily residue inside brewing vessels.",
+        "Its vapors remain noticeable long after preparation."
+      ],
+      "distinguishing_features": [
+        "Produces immediate warming sensation on contact.",
+        "Highly concentrated compared to ordinary pepper."
+      ],
+      "environmental_effects": [
+        "Temporary irritation of eyes and nose in enclosed spaces."
+      ],
+      "limitations": [
+        "Overuse can damage delicate potion mixtures."
+      ],
+      "investigator_notes": [
+        "The lingering peppery odor often identifies recent Pepperup Potion brewing."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "pepperup_potion"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Potion Ingredient"
+    }
+  },
+
+  {
+    "id": "knotgrass",
+    "name": "Knotgrass",
+    "category": "plant",
+
+    "identification": {
+      "color": "Deep green",
+      "odor": "Fresh cut grass"
+    },
+
+    "regular": {
+      "overview": [
+        "A hardy magical herb commonly used in transformation potions.",
+        "Usually harvested while fresh."
+      ],
+      "observable_signs": [
+        "Long narrow leaves.",
+        "Braided stems."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Fresh sap oxidizes within several hours.",
+        "Cut stems reveal recent harvesting."
+      ],
+      "distinguishing_features": [
+        "Characteristic knotted stem growth.",
+        "Retains magical potency after drying."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Most effective when freshly harvested."
+      ],
+      "investigator_notes": [
+        "Freshly cut Knotgrass may help establish when potion ingredients were gathered."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "fluxweed",
+    "name": "Fluxweed",
+    "category": "plant",
+
+    "identification": {
+      "color": "Bright green",
+      "odor": "Fresh herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical herb prized for its use in advanced potion-making.",
+        "Its quality depends heavily on harvest timing."
+      ],
+      "observable_signs": [
+        "Thin leafy stalks.",
+        "Bundles hung for drying."
+      ],
+      "common_uses": [
+        "Brewing Polyjuice Potion."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Recently harvested samples contain high magical energy.",
+        "Older samples lose potency noticeably."
+      ],
+      "distinguishing_features": [
+        "Harvest timing greatly affects quality.",
+        "Often cultivated rather than gathered wild."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Rapidly loses effectiveness after poor storage."
+      ],
+      "investigator_notes": [
+        "Harvest records for Fluxweed may help establish when a potion was brewed."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "polyjuice_potion"
+      ],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Faint green glow",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "asphodel",
+    "name": "Asphodel",
+    "category": "plant",
+
+    "identification": {
+      "color": "Pale white",
+      "odor": "Light floral scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A flowering magical plant commonly used in sleeping potions.",
+        "Often processed into powdered form."
+      ],
+      "observable_signs": [
+        "White blossoms.",
+        "Dried root fragments."
+      ],
+      "common_uses": [
+        "Brewing Draught of Living Death."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Powder residue settles into brewing equipment.",
+        "Root fibers remain identifiable after grinding."
+      ],
+      "distinguishing_features": [
+        "Large medicinal root system.",
+        "Frequently paired with Wormwood."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Roots deteriorate if stored damp."
+      ],
+      "investigator_notes": [
+        "Asphodel and Wormwood discovered together strongly suggest advanced sleeping potion preparation."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "draught_of_living_death"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "wormwood",
+    "name": "Wormwood",
+    "category": "plant",
+
+    "identification": {
+      "color": "Gray-green",
+      "odor": "Strong bitter herbal aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "A bitter magical herb frequently paired with Asphodel.",
+        "Widely used in sedative and sleeping potions."
+      ],
+      "observable_signs": [
+        "Silvery leaves.",
+        "Powdered herb residue."
+      ],
+      "common_uses": [
+        "Brewing Draught of Living Death."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Its oils leave a characteristic residue on glassware.",
+        "Retains a strong odor long after processing."
+      ],
+      "distinguishing_features": [
+        "Recognizable bitter scent.",
+        "Often ground immediately before brewing."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Loses potency with prolonged exposure to sunlight."
+      ],
+      "investigator_notes": [
+        "Persistent bitter odor in a brewing area often indicates recent Wormwood use."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "draught_of_living_death"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "sopophorous_bean",
+    "name": "Sopophorous Bean",
+    "category": "plant",
+
+    "identification": {
+      "color": "Dark purple",
+      "odor": "Sweet earthy scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical bean valued for its powerful sleep-inducing properties.",
+        "Juice is commonly extracted before brewing."
+      ],
+      "observable_signs": [
+        "Oval purple beans.",
+        "Sticky juice residue."
+      ],
+      "common_uses": [
+        "Brewing Draught of Living Death.",
+        "Brewing Sleeping Draught."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Bean juice leaves distinctive purple staining.",
+        "Residue remains detectable after brewing."
+      ],
+      "distinguishing_features": [
+        "Produces far more juice when properly prepared.",
+        "Exceptionally rich in sleep-inducing magical compounds."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Bruises easily during handling."
+      ],
+      "investigator_notes": [
+        "Purple residue around preparation tables often originates from Sopophorous Beans."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "draught_of_living_death",
+        "sleeping_draught"
+      ],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Faint purple glow",
+      "danger_level": 2,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "valerian",
+    "name": "Valerian",
+    "category": "plant",
+
+    "identification": {
+      "color": "Cream-colored root",
+      "odor": "Strong earthy herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A medicinal magical root used in calming and sleeping potions.",
+        "Frequently found in healer inventories."
+      ],
+      "observable_signs": [
+        "Twisted dried roots.",
+        "Powdered root fragments."
+      ],
+      "common_uses": [
+        "Brewing Draught of Living Death.",
+        "Brewing Sleeping Draught."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Root fibers remain identifiable after grinding.",
+        "Distinct aromatic oils linger inside brewing vessels."
+      ],
+      "distinguishing_features": [
+        "Powerful natural calming properties.",
+        "Recognizable twisted root structure."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Most effective when stored dry."
+      ],
+      "investigator_notes": [
+        "The lingering scent of Valerian often persists long after brewing equipment has been cleaned."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "draught_of_living_death",
+        "sleeping_draught"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+  {
+    "id": "aconite",
+    "name": "Aconite (Wolfsbane)",
+    "category": "plant",
+
+    "identification": {
+      "color": "Deep violet flowers",
+      "odor": "Sharp bitter herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A highly toxic magical plant also known as Wolfsbane or Monkshood.",
+        "Essential for brewing Wolfsbane Potion."
+      ],
+      "observable_signs": [
+        "Tall stems bearing violet flowers.",
+        "Thick tuberous roots.",
+        "Milky sap when freshly cut."
+      ],
+      "common_uses": [
+        "Brewing Wolfsbane Potion.",
+        "Advanced potion-making."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Plant sap remains detectable on cutting tools.",
+        "Pollen can persist on clothing for several days.",
+        "Root fragments survive most brewing preparation."
+      ],
+      "distinguishing_features": [
+        "Distinctive hood-shaped violet flowers.",
+        "Highly toxic even before magical processing."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Dangerous to handle without protection.",
+        "Fresh plants are considerably more potent than dried specimens."
+      ],
+      "investigator_notes": [
+        "Freshly harvested Aconite strongly suggests either Wolfsbane Potion brewing or research involving dangerous toxins."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "wolfsbane_potion",
+        "werewolf"
+      ],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 4,
+      "ministry_classification": "Restricted Magical Plant"
+    }
+  },
+
+  {
+    "id": "dittany",
+    "name": "Dittany",
+    "category": "plant",
+
+    "identification": {
+      "color": "Bright green leaves",
+      "odor": "Fresh minty herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A valuable healing herb renowned for its restorative properties.",
+        "Widely used by healers and potion masters."
+      ],
+      "observable_signs": [
+        "Broad aromatic leaves.",
+        "Bundles of freshly cut herbs.",
+        "Dried leaf fragments."
+      ],
+      "common_uses": [
+        "Brewing Wiggenweld Potion.",
+        "Healing preparations."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaf oils remain detectable on medical bandages.",
+        "Fresh sap oxidizes within a few hours."
+      ],
+      "distinguishing_features": [
+        "Strong medicinal aroma.",
+        "Rapidly identifiable through magical residue."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Loses effectiveness if improperly dried."
+      ],
+      "investigator_notes": [
+        "Fresh Dittany near a crime scene may indicate that injuries were treated before authorities arrived."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "wiggenweld_potion"
+      ],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Soft green glow",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "lavender",
+    "name": "Lavender",
+    "category": "plant",
+
+    "identification": {
+      "color": "Soft purple flowers",
+      "odor": "Strong floral fragrance"
+    },
+
+    "regular": {
+      "overview": [
+        "A calming magical herb used in restorative and sleeping potions.",
+        "Often cultivated in healer's gardens."
+      ],
+      "observable_signs": [
+        "Purple flowering stems.",
+        "Bundles hanging to dry."
+      ],
+      "common_uses": [
+        "Brewing Sleeping Draught."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Floral oils remain on brewing equipment.",
+        "Dried petals are easily identifiable under magnification."
+      ],
+      "distinguishing_features": [
+        "Highly aromatic.",
+        "Retains fragrance after drying."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Fresh flowers possess the strongest magical properties."
+      ],
+      "investigator_notes": [
+        "Fresh Lavender found alongside Valerian often indicates sedative potion preparation."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "sleeping_draught"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "mandrake",
+    "name": "Mandrake",
+    "category": "plant",
+
+    "identification": {
+      "color": "Dark green leaves",
+      "odor": "Rich damp soil"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical plant whose root resembles a human infant.",
+        "Its cry is dangerous, while mature Mandrakes are essential in restorative potions."
+      ],
+      "observable_signs": [
+        "Large leafy crown.",
+        "Human-shaped root.",
+        "Recently disturbed soil."
+      ],
+      "common_uses": [
+        "Restorative potions.",
+        "Reversing magical petrification."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Fresh root fibers remain in disturbed soil.",
+        "Handling equipment may retain traces of Mandrake sap."
+      ],
+      "distinguishing_features": [
+        "Only magical plant known for its lethal or incapacitating cry.",
+        "Root becomes more human-like as it matures."
+      ],
+      "environmental_effects": [
+        "Recently harvested beds show distinctive root cavities."
+      ],
+      "limitations": [
+        "Requires hearing protection during harvesting.",
+        "Immature plants have weaker restorative properties."
+      ],
+      "investigator_notes": [
+        "Freshly harvested Mandrakes may indicate recent treatment of petrified victims."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Extremely High",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "Restricted Magical Plant"
+    }
+  },
+
+  {
+    "id": "gillyweed",
+    "name": "Gillyweed",
+    "category": "plant",
+
+    "identification": {
+      "color": "Sea green",
+      "odor": "Fresh seawater"
+    },
+
+    "regular": {
+      "overview": [
+        "An aquatic magical plant that temporarily enables underwater breathing.",
+        "Usually consumed fresh."
+      ],
+      "observable_signs": [
+        "Slimy green fronds.",
+        "Moist storage containers."
+      ],
+      "common_uses": [
+        "Underwater exploration.",
+        "Magical rescue operations."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Salt deposits frequently remain on stored samples.",
+        "Fragments dry rapidly after removal from water."
+      ],
+      "distinguishing_features": [
+        "Remains moist longer than most aquatic plants.",
+        "Highly perishable."
+      ],
+      "environmental_effects": [
+        "Thrives only in aquatic environments."
+      ],
+      "limitations": [
+        "Short-lived effects after consumption.",
+        "Spoils quickly when dry."
+      ],
+      "investigator_notes": [
+        "Fresh Gillyweed near a shoreline may suggest recent underwater activity."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Plant"
+    }
+  },
+
+  {
+    "id": "devils_snare",
+    "name": "Devil's Snare",
+    "category": "plant",
+
+    "identification": {
+      "color": "Dark green",
+      "odor": "Wet moss"
+    },
+
+    "regular": {
+      "overview": [
+        "A dangerous magical vine that constricts living creatures.",
+        "Prefers dark and damp environments."
+      ],
+      "observable_signs": [
+        "Dense tangled vines.",
+        "Broken stems near escape attempts.",
+        "Crushed vegetation."
+      ],
+      "common_uses": [
+        "Protecting restricted areas.",
+        "Natural magical defense."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Constricting vines leave spiral bruising patterns.",
+        "Plant sap remains on clothing after contact."
+      ],
+      "distinguishing_features": [
+        "Retreats from bright light and heat.",
+        "Rapidly tightens when prey struggles."
+      ],
+      "environmental_effects": [
+        "Overgrows enclosed damp spaces.",
+        "Suppresses nearby vegetation."
+      ],
+      "limitations": [
+        "Repelled by bright light.",
+        "Vulnerable to fire."
+      ],
+      "investigator_notes": [
+        "Uniform spiral bruises combined with plant residue strongly suggest Devil's Snare rather than assault."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "None",
+      "danger_level": 4,
+      "ministry_classification": "Dangerous Magical Plant"
+    }
+  },
+
+  {
+    "id": "venomous_tentacula",
+    "name": "Venomous Tentacula",
+    "category": "plant",
+
+    "identification": {
+      "color": "Dark green with purple tendrils",
+      "odor": "Sharp acidic vegetation"
+    },
+
+    "regular": {
+      "overview": [
+        "A carnivorous magical plant equipped with venomous vines and spines.",
+        "Frequently cultivated under controlled greenhouse conditions."
+      ],
+      "observable_signs": [
+        "Long moving tendrils.",
+        "Purple venomous spikes.",
+        "Acidic sap droplets."
+      ],
+      "common_uses": [
+        "Harvesting venom.",
+        "Advanced Herbology.",
+        "Potion ingredients."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Venom leaves chemically distinctive residue.",
+        "Spine punctures are narrow and evenly spaced.",
+        "Sap remains active for several hours after harvesting."
+      ],
+      "distinguishing_features": [
+        "Actively attacks nearby movement.",
+        "Produces both venom and constricting vines."
+      ],
+      "environmental_effects": [
+        "Rapidly dominates enclosed growing areas.",
+        "Damages surrounding non-magical plants."
+      ],
+      "limitations": [
+        "Requires specialized containment.",
+        "Sensitive to improper greenhouse conditions."
+      ],
+      "investigator_notes": [
+        "Multiple narrow puncture wounds accompanied by acidic sap residue often indicate Venomous Tentacula contact."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Low",
+      "light": "None",
+      "danger_level": 4,
+      "ministry_classification": "Dangerous Magical Plant"
+    }
+  },
+
+  {
+    "id": "time_turner",
+    "name": "Time-Turner",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Polished gold",
+      "odor": "None"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical hourglass that allows limited travel backward through time.",
+        "Strictly regulated by the Ministry of Magic due to the severe risks of temporal interference."
+      ],
+      "observable_signs": [
+        "Small rotating golden hourglass.",
+        "Exceptionally fine magical engravings.",
+        "Blue or silver sand suspended inside."
+      ],
+      "common_uses": [
+        "Authorized academic scheduling.",
+        "Restricted Ministry operations."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves faint temporal magical residue.",
+        "Residual magic weakens over several hours.",
+        "Repeated use can create overlapping magical signatures."
+      ],
+      "distinguishing_features": [
+        "Only artifact known to safely manipulate localized time.",
+        "Extremely difficult to counterfeit."
+      ],
+      "environmental_effects": [
+        "May produce overlapping witness accounts.",
+        "Can create duplicated physical presence during the travel window."
+      ],
+      "limitations": [
+        "Limited duration of time travel.",
+        "Unauthorized use is prohibited."
+      ],
+      "investigator_notes": [
+        "Conflicting eyewitness timelines should not immediately be dismissed if temporal residue is detected."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Extremely Rare",
+      "noise": "None",
+      "light": "Soft golden shimmer",
+      "danger_level": 5,
+      "ministry_classification": "Restricted Magical Artifact"
+    }
+  },
+
+  {
+    "id": "invisibility_cloak",
+    "name": "Invisibility Cloak",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Silvery gray",
+      "odor": "Clean fabric"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical cloak that conceals the wearer from ordinary sight.",
+        "High-quality cloaks retain their enchantment indefinitely."
+      ],
+      "observable_signs": [
+        "Silvery fabric with an unusually smooth texture.",
+        "Objects disappearing beneath the cloth."
+      ],
+      "common_uses": [
+        "Stealth.",
+        "Observation.",
+        "Concealment."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "May retain hair fibers or skin cells from previous wearers.",
+        "Produces faint concealment magic around the fabric.",
+        "Footprints without a visible source may indicate use."
+      ],
+      "distinguishing_features": [
+        "Unlike Disillusionment Charms, hides objects completely.",
+        "True cloaks do not lose effectiveness with age."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Does not silence movement.",
+        "Can be revealed through indirect evidence such as footprints."
+      ],
+      "investigator_notes": [
+        "Invisible suspects still leave ordinary physical evidence unless additional magic is used."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "disillusionment_charm"
+      ],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Magical Artifact"
+    }
+  },
+
+  {
+    "id": "pensieve",
+    "name": "Pensieve",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Gray stone",
+      "odor": "Cool stone"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical basin used to store and review memories.",
+        "Allows memories to be examined independently of the original witness."
+      ],
+      "observable_signs": [
+        "Stone basin filled with swirling silver memories.",
+        "Ancient magical runes."
+      ],
+      "common_uses": [
+        "Memory preservation.",
+        "Historical review.",
+        "Investigation."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Stored memories retain their own magical signature.",
+        "Tampered memories may show discontinuities or magical distortion."
+      ],
+      "distinguishing_features": [
+        "Contains extracted memories rather than creating illusions.",
+        "Multiple memories may coexist safely."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Memory accuracy depends on the original source.",
+        "Memories can be altered before extraction."
+      ],
+      "investigator_notes": [
+        "Pensieve evidence should be corroborated whenever memory manipulation is suspected."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "obliviate"
+      ],
+      "rarity": "Rare",
+      "noise": "Low",
+      "light": "Silver glow",
+      "danger_level": 2,
+      "ministry_classification": "Restricted Magical Artifact"
+    }
+  },
+
+  {
+    "id": "remembrall",
+    "name": "Remembrall",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Clear glass with red smoke",
+      "odor": "None"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical glass sphere that indicates when its owner has forgotten something.",
+        "It does not reveal what has been forgotten."
+      ],
+      "observable_signs": [
+        "Palm-sized crystal sphere.",
+        "Red smoke filling the interior when activated."
+      ],
+      "common_uses": [
+        "Personal memory aid."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual activation magic lingers briefly after use.",
+        "Surface commonly retains fingerprints."
+      ],
+      "distinguishing_features": [
+        "Detects forgotten tasks but provides no additional information."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Only useful to its owner.",
+        "Cannot identify forgotten information."
+      ],
+      "investigator_notes": [
+        "An activated Remembrall does not necessarily indicate memory modification."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "obliviate"
+      ],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "Soft red glow",
+      "danger_level": 1,
+      "ministry_classification": "Magical Artifact"
+    }
+  },
+
+  {
+    "id": "portkey",
+    "name": "Portkey",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Varies",
+      "odor": "Depends on the object"
+    },
+
+    "regular": {
+      "overview": [
+        "An ordinary object enchanted to transport anyone touching it to a predetermined destination."
+      ],
+      "observable_signs": [
+        "Appears to be an everyday object.",
+        "May emit faint magical pulses under examination."
+      ],
+      "common_uses": [
+        "Long-distance transportation.",
+        "Emergency evacuation.",
+        "Organized travel."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves residual transportation magic.",
+        "Often retains fingerprints from multiple travelers."
+      ],
+      "distinguishing_features": [
+        "Can be disguised as nearly any object.",
+        "Destination is fixed during enchantment."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Usually activates only under predetermined conditions."
+      ],
+      "investigator_notes": [
+        "Transportation residue without Apparition signatures may indicate Portkey use."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "portus"
+      ],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Brief blue flash",
+      "danger_level": 2,
+      "ministry_classification": "Restricted Magical Artifact"
+    }
+  },
+
+  {
+    "id": "marauders_map",
+    "name": "Marauder's Map",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Aged parchment",
+      "odor": "Old paper"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical map that displays every person inside Hogwarts in real time."
+      ],
+      "observable_signs": [
+        "Blank parchment until activated.",
+        "Animated ink markings."
+      ],
+      "common_uses": [
+        "Navigation.",
+        "Tracking movement."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Ink retains complex tracking enchantments.",
+        "Repeated folding leaves predictable wear patterns."
+      ],
+      "distinguishing_features": [
+        "Continuously updates occupant locations.",
+        "Protected against unauthorized access."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Limited to Hogwarts.",
+        "Requires correct activation."
+      ],
+      "investigator_notes": [
+        "If recovered quickly, the map may provide valuable movement evidence."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "hogwarts"
+      ],
+      "rarity": "Unique",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Restricted Magical Artifact"
+    }
+  },
+
+  {
+    "id": "sneakoscope",
+    "name": "Sneakoscope",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Bright silver",
+      "odor": "Metal"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical device that detects deception or suspicious activity nearby."
+      ],
+      "observable_signs": [
+        "Small spinning silver top.",
+        "Rapid spinning during activation."
+      ],
+      "common_uses": [
+        "Security.",
+        "Detecting deception."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual detection magic remains briefly after activation.",
+        "Mechanical wear may indicate frequent use."
+      ],
+      "distinguishing_features": [
+        "Responds to dishonesty rather than Dark Magic.",
+        "Sensitive to magical interference."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Can produce false positives in crowded magical environments."
+      ],
+      "investigator_notes": [
+        "Activation alone should never be treated as definitive evidence."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "High",
+      "light": "Soft silver glow",
+      "danger_level": 1,
+      "ministry_classification": "Magical Device"
+    }
+  },
+
+  {
+    "id": "omnioculars",
+    "name": "Omnioculars",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Black with brass trim",
+      "odor": "Leather"
+    },
+
+    "regular": {
+      "overview": [
+        "Magical binoculars capable of replaying and slowing viewed events."
+      ],
+      "observable_signs": [
+        "Heavy brass adjustment knobs.",
+        "Large enchanted lenses."
+      ],
+      "common_uses": [
+        "Observation.",
+        "Sporting events.",
+        "Evidence review."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "May retain recently recorded visual sequences.",
+        "Lens enchantments produce distinct magical residue."
+      ],
+      "distinguishing_features": [
+        "Can replay previously viewed events.",
+        "Allows frame-by-frame observation."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Only stores limited viewing history."
+      ],
+      "investigator_notes": [
+        "Recently used Omnioculars may contain valuable eyewitness recordings."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Soft lens glow",
+      "danger_level": 1,
+      "ministry_classification": "Magical Device"
+    }
+  },
+
+  {
+    "id": "extendable_ears",
+    "name": "Extendable Ears",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Flesh pink",
+      "odor": "Rubber"
+    },
+
+    "regular": {
+      "overview": [
+        "An enchanted listening device capable of transmitting distant conversations."
+      ],
+      "observable_signs": [
+        "Long flesh-colored magical string.",
+        "Ear-shaped listening end."
+      ],
+      "common_uses": [
+        "Eavesdropping.",
+        "Surveillance."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "String fibers may retain fingerprints.",
+        "Listening charm leaves faint magical residue."
+      ],
+      "distinguishing_features": [
+        "Functions without requiring line of sight.",
+        "Can bypass ordinary walls."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Can be detected by some protective enchantments."
+      ],
+      "investigator_notes": [
+        "Finding Extendable Ears suggests premeditated surveillance rather than spontaneous observation."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "muffliato"
+      ],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Magical Device"
+    }
+  },
+
+  {
+    "id": "howler",
+    "name": "Howler",
+    "category": "artifact",
+
+    "identification": {
+      "color": "Red envelope",
+      "odor": "Parchment"
+    },
+
+    "regular": {
+      "overview": [
+        "An enchanted letter that loudly delivers its recorded message if unopened."
+      ],
+      "observable_signs": [
+        "Bright red envelope.",
+        "Envelope vibrates before opening."
+      ],
+      "common_uses": [
+        "Urgent communication.",
+        "Formal reprimands."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual voice magic remains after activation.",
+        "Burnt paper fragments may remain after self-destruction."
+      ],
+      "distinguishing_features": [
+        "Self-destructs after delivering its message.",
+        "Volume is significantly amplified through magic."
+      ],
+      "environmental_effects": [
+        "Temporary noise disturbance."
+      ],
+      "limitations": [
+        "Single-use artifact.",
+        "Cannot be reused after activation."
+      ],
+      "investigator_notes": [
+        "Fragments of a destroyed Howler may help establish recent communications between suspects."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Very High",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Magical Artifact"
+    }
+  },
+
+  {
+    "id": "hogwarts",
+    "name": "Hogwarts Castle",
+    "category": "location",
+
+    "identification": {
+      "color": "Gray stone",
+      "odor": "Old stone and parchment"
+    },
+
+    "regular": {
+      "overview": [
+        "The principal school of witchcraft and wizardry in Britain.",
+        "A vast enchanted castle containing numerous magical rooms, passages, and protective enchantments."
+      ],
+      "observable_signs": [
+        "Ancient stone towers.",
+        "Moving staircases.",
+        "Living portraits.",
+        "Floating candles.",
+        "Powerful magical wards."
+      ],
+      "common_uses": [
+        "Magical education.",
+        "Research.",
+        "Residence for students and staff.",
+        "Official school events."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Background magical residue is exceptionally high throughout the castle.",
+        "Protective wards may obscure or overlap with spell residue.",
+        "The castle's magic can complicate precise dating of magical evidence.",
+        "Areas with heavy student traffic are prone to rapid evidence contamination."
+      ],
+      "distinguishing_features": [
+        "Among the most heavily enchanted buildings in Britain.",
+        "Contains numerous concealed passages and magically concealed rooms.",
+        "Several areas possess unique magical signatures not found elsewhere."
+      ],
+      "environmental_effects": [
+        "Constant ambient magical activity.",
+        "Frequent movement of students and staff.",
+        "Dynamic architecture in certain sections."
+      ],
+      "limitations": [
+        "Large size significantly increases search times.",
+        "Numerous authorized magical activities generate background magical noise."
+      ],
+      "investigator_notes": [
+        "Investigators should establish an exact room or corridor before interpreting magical residue, as ambient castle magic can produce misleading readings.",
+        "Cross-reference evidence with castle schedules, class timetables, and known staff or student movements whenever possible."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "room_of_requirement",
+        "hogwarts_kitchens",
+        "chamber_of_secrets",
+        "forbidden_forest",
+        "marauders_map"
+      ],
+      "rarity": "Unique",
+      "noise": "High",
+      "light": "Bright",
+      "danger_level": 2,
+      "ministry_classification": "Protected Educational Institution"
+    }
+  },
+
+  {
+    "id": "forbidden_forest",
+    "name": "Forbidden Forest",
+    "category": "location",
+
+    "identification": {
+      "color": "Dark green",
+      "odor": "Damp earth and pine"
+    },
+
+    "regular": {
+      "overview": [
+        "A vast ancient forest bordering Hogwarts, home to numerous magical creatures and plants.",
+        "Entry by students is generally prohibited due to the inherent dangers."
+      ],
+      "observable_signs": [
+        "Dense tree canopy.",
+        "Heavy undergrowth.",
+        "Numerous creature tracks.",
+        "Persistent low light."
+      ],
+      "common_uses": [
+        "Habitat for magical creatures.",
+        "Herb gathering.",
+        "Occasional Ministry investigations."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Mixed magical residues are common due to overlapping creature territories.",
+        "Footprints deteriorate rapidly because of dense vegetation and wildlife.",
+        "Evidence contamination is frequent."
+      ],
+      "distinguishing_features": [
+        "Contains one of Britain's highest concentrations of magical fauna.",
+        "Numerous protected species inhabit the forest."
+      ],
+      "environmental_effects": [
+        "Limited visibility.",
+        "High humidity.",
+        "Dense vegetation complicates searches."
+      ],
+      "limitations": [
+        "Navigation is difficult without experience.",
+        "Evidence is easily disturbed by wildlife."
+      ],
+      "investigator_notes": [
+        "Investigators should expect multiple unrelated magical signatures at nearly every scene."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "acromantula",
+        "centaur",
+        "unicorn",
+        "thestral"
+      ],
+      "rarity": "Unique",
+      "noise": "Medium",
+      "light": "Low",
+      "danger_level": 4,
+      "ministry_classification": "Protected Magical Location"
+    }
+  },
+
+  {
+    "id": "room_of_requirement",
+    "name": "Room of Requirement",
+    "category": "location",
+
+    "identification": {
+      "color": "Varies",
+      "odor": "Varies"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical room within Hogwarts that changes its interior to suit the needs of the user.",
+        "Appears only when genuinely required."
+      ],
+      "observable_signs": [
+        "Blank wall transforming into a doorway.",
+        "Interior changes between visits."
+      ],
+      "common_uses": [
+        "Storage.",
+        "Training.",
+        "Hiding objects.",
+        "Emergency shelter."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual magic reflects the room's most recent configuration.",
+        "Stored objects often retain magical signatures from multiple owners."
+      ],
+      "distinguishing_features": [
+        "No permanent internal layout.",
+        "Responds to intent rather than spoken commands."
+      ],
+      "environmental_effects": [
+        "Architecture changes dynamically.",
+        "Evidence locations may differ between visits."
+      ],
+      "limitations": [
+        "Requires genuine need to access.",
+        "Interior cannot always be reproduced exactly."
+      ],
+      "investigator_notes": [
+        "Document the room immediately upon entry, as later visits may reveal an entirely different layout."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "hogwarts"
+      ],
+      "rarity": "Unique",
+      "noise": "None",
+      "light": "Varies",
+      "danger_level": 3,
+      "ministry_classification": "Protected Magical Location"
+    }
+  },
+
+  {
+    "id": "hogwarts_kitchens",
+    "name": "Hogwarts Kitchens",
+    "category": "location",
+
+    "identification": {
+      "color": "Warm brown",
+      "odor": "Fresh bread and cooked meals"
+    },
+
+    "regular": {
+      "overview": [
+        "The kitchens beneath Hogwarts where House-Elves prepare meals for the school."
+      ],
+      "observable_signs": [
+        "Large cooking areas.",
+        "Enchanted cookware.",
+        "Numerous food supplies."
+      ],
+      "common_uses": [
+        "Meal preparation.",
+        "Food storage."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Elf magic residue is common throughout the kitchens.",
+        "Food contamination investigations are complicated by constant activity."
+      ],
+      "distinguishing_features": [
+        "Operated primarily by House-Elves.",
+        "Nearly continuous magical food preparation."
+      ],
+      "environmental_effects": [
+        "High heat.",
+        "Constant movement.",
+        "Frequent magical activity."
+      ],
+      "limitations": [
+        "Routine activity quickly destroys trace evidence."
+      ],
+      "investigator_notes": [
+        "Time-sensitive evidence should be collected immediately before routine cleaning removes it."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "house_elf"
+      ],
+      "rarity": "Unique",
+      "noise": "High",
+      "light": "Bright",
+      "danger_level": 1,
+      "ministry_classification": "Restricted Hogwarts Facility"
+    }
+  },
+
+  {
+    "id": "chamber_of_secrets",
+    "name": "Chamber of Secrets",
+    "category": "location",
+
+    "identification": {
+      "color": "Dark stone",
+      "odor": "Cold damp stone"
+    },
+
+    "regular": {
+      "overview": [
+        "A hidden chamber beneath Hogwarts associated with Salazar Slytherin and the Basilisk."
+      ],
+      "observable_signs": [
+        "Ancient stone architecture.",
+        "Serpent imagery.",
+        "Extensive tunnel system."
+      ],
+      "common_uses": [
+        "None; historically sealed."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Dark magical residue is widespread.",
+        "Basilisk remains may still be recoverable.",
+        "Ancient magical enchantments persist."
+      ],
+      "distinguishing_features": [
+        "Accessible through Parseltongue.",
+        "Contains unique Slytherin architecture."
+      ],
+      "environmental_effects": [
+        "High humidity.",
+        "Poor air circulation.",
+        "Limited visibility."
+      ],
+      "limitations": [
+        "Difficult to access.",
+        "Hazardous structural conditions."
+      ],
+      "investigator_notes": [
+        "Ancient magical residue should not automatically be attributed to recent criminal activity."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "basilisk"
+      ],
+      "rarity": "Unique",
+      "noise": "Low",
+      "light": "Very Low",
+      "danger_level": 5,
+      "ministry_classification": "Restricted Magical Site"
+    }
+  },
+
+  {
+    "id": "knockturn_alley",
+    "name": "Knockturn Alley",
+    "category": "location",
+
+    "identification": {
+      "color": "Dark gray",
+      "odor": "Smoke and damp stone"
+    },
+
+    "regular": {
+      "overview": [
+        "A notorious shopping district specializing in Dark and obscure magical goods."
+      ],
+      "observable_signs": [
+        "Poor lighting.",
+        "Old storefronts.",
+        "Numerous concealed entrances."
+      ],
+      "common_uses": [
+        "Trade in rare magical artifacts.",
+        "Specialized potion ingredients."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Dark magical residue is common.",
+        "Stolen or unregistered magical artifacts frequently circulate here."
+      ],
+      "distinguishing_features": [
+        "Higher concentration of restricted merchandise than most wizarding locations."
+      ],
+      "environmental_effects": [
+        "Crowded narrow streets.",
+        "Reduced visibility."
+      ],
+      "limitations": [
+        "High likelihood of evidence contamination.",
+        "Witness cooperation may be limited."
+      ],
+      "investigator_notes": [
+        "The presence of Dark magic residue alone is insufficient to establish criminal activity."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Unique",
+      "noise": "Medium",
+      "light": "Low",
+      "danger_level": 4,
+      "ministry_classification": "High-Risk Wizarding District"
+    }
+  },
+
+  {
+    "id": "diagon_alley",
+    "name": "Diagon Alley",
+    "category": "location",
+
+    "identification": {
+      "color": "Brown stone",
+      "odor": "Fresh parchment and potion ingredients"
+    },
+
+    "regular": {
+      "overview": [
+        "The primary commercial district of magical Britain."
+      ],
+      "observable_signs": [
+        "Busy storefronts.",
+        "Owl deliveries.",
+        "Frequent magical commerce."
+      ],
+      "common_uses": [
+        "Shopping.",
+        "Banking.",
+        "Potion ingredient trade."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Heavy pedestrian traffic rapidly contaminates evidence.",
+        "Large amounts of legal magical residue are expected."
+      ],
+      "distinguishing_features": [
+        "Contains numerous licensed magical businesses."
+      ],
+      "environmental_effects": [
+        "Constant commercial activity.",
+        "Crowded streets."
+      ],
+      "limitations": [
+        "Witness identification may be difficult during busy periods."
+      ],
+      "investigator_notes": [
+        "Investigators should prioritize surveillance records and shop inventories over trace evidence."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Unique",
+      "noise": "High",
+      "light": "Bright",
+      "danger_level": 1,
+      "ministry_classification": "Wizarding Commercial District"
+    }
+  },
+
+  {
+    "id": "ministry_of_magic",
+    "name": "Ministry of Magic",
+    "category": "location",
+
+    "identification": {
+      "color": "Dark emerald",
+      "odor": "Polished stone"
+    },
+
+    "regular": {
+      "overview": [
+        "The governing body of magical Britain responsible for magical law and regulation."
+      ],
+      "observable_signs": [
+        "Government offices.",
+        "Secure fireplaces.",
+        "Extensive magical security."
+      ],
+      "common_uses": [
+        "Government administration.",
+        "Law enforcement.",
+        "Licensing."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Security enchantments record significant magical activity.",
+        "Restricted areas maintain extensive magical logs."
+      ],
+      "distinguishing_features": [
+        "Highest concentration of official protective enchantments."
+      ],
+      "environmental_effects": [
+        "Heavy magical traffic.",
+        "Continuous security monitoring."
+      ],
+      "limitations": [
+        "Evidence access may require official authorization."
+      ],
+      "investigator_notes": [
+        "Official magical records should be consulted before relying solely on physical evidence."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [],
+      "rarity": "Unique",
+      "noise": "Medium",
+      "light": "Bright",
+      "danger_level": 2,
+      "ministry_classification": "Government Facility"
+    }
+  },
+
+  {
+    "id": "st_mungos_hospital",
+    "name": "St. Mungo's Hospital",
+    "category": "location",
+
+    "identification": {
+      "color": "White",
+      "odor": "Healing herbs and antiseptic potions"
+    },
+
+    "regular": {
+      "overview": [
+        "Britain's primary magical hospital specializing in magical injuries and illnesses."
+      ],
+      "observable_signs": [
+        "Healing wards.",
+        "Potion dispensaries.",
+        "Numerous medical staff."
+      ],
+      "common_uses": [
+        "Medical treatment.",
+        "Recovery.",
+        "Research."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Healing potion residue is widespread.",
+        "Medical records may corroborate injury timelines."
+      ],
+      "distinguishing_features": [
+        "Specializes exclusively in magical medicine."
+      ],
+      "environmental_effects": [
+        "Continuous healing magic.",
+        "Frequent patient movement."
+      ],
+      "limitations": [
+        "Patient confidentiality restricts evidence access."
+      ],
+      "investigator_notes": [
+        "Healing residue should not be mistaken for evidence of magical assault."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "wiggenweld_potion",
+        "blood_replenishing_potion",
+        "skele_gro"
+      ],
+      "rarity": "Unique",
+      "noise": "Medium",
+      "light": "Bright",
+      "danger_level": 1,
+      "ministry_classification": "Medical Facility"
+    }
+  },
+
+  {
+    "id": "azkaban",
+    "name": "Azkaban",
+    "category": "location",
+
+    "identification": {
+      "color": "Dark gray",
+      "odor": "Saltwater and damp stone"
+    },
+
+    "regular": {
+      "overview": [
+        "The wizarding prison of Britain, located on a remote island and historically guarded by Dementors."
+      ],
+      "observable_signs": [
+        "Massive stone fortress.",
+        "Harsh coastal environment.",
+        "Heavy magical security."
+      ],
+      "common_uses": [
+        "Imprisonment of dangerous witches and wizards."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Residual despair magic may persist long after Dementor presence.",
+        "Protective enchantments cover the entire facility."
+      ],
+      "distinguishing_features": [
+        "Remote island location.",
+        "Extensive magical containment systems."
+      ],
+      "environmental_effects": [
+        "Extreme isolation.",
+        "Persistent psychological stress."
+      ],
+      "limitations": [
+        "Access is heavily restricted."
+      ],
+      "investigator_notes": [
+        "Psychological symptoms experienced by witnesses may result from residual environmental magic rather than recent criminal acts."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "dementor"
+      ],
+      "rarity": "Unique",
+      "noise": "Low",
+      "light": "Very Low",
+      "danger_level": 5,
+      "ministry_classification": "Maximum Security Prison"
+    }
+  },
+
+  {
+    "id": "hogsmeade",
+    "name": "Hogsmeade Village",
+    "category": "location",
+
+    "identification": {
+      "color": "Stone gray",
+      "odor": "Wood smoke and baked goods"
+    },
+
+    "regular": {
+      "overview": [
+        "Britain's only entirely wizarding village, located near Hogwarts."
+      ],
+      "observable_signs": [
+        "Stone cottages.",
+        "Busy shops.",
+        "Seasonal decorations."
+      ],
+      "common_uses": [
+        "Shopping.",
+        "Dining.",
+        "Social gatherings."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Commercial activity quickly contaminates physical evidence.",
+        "Shop records often assist timeline reconstruction."
+      ],
+      "distinguishing_features": [
+        "Entirely magical population.",
+        "Close proximity to Hogwarts."
+      ],
+      "environmental_effects": [
+        "Frequent pedestrian traffic.",
+        "Numerous magical businesses."
+      ],
+      "limitations": [
+        "Crowded conditions reduce witness reliability."
+      ],
+      "investigator_notes": [
+        "Collect witness statements promptly, as visitor turnover is high."
+      ]
+    },
+
+    "engine": {
+      "related_entities": [
+        "hogwarts"
+      ],
+      "rarity": "Unique",
+      "noise": "High",
+      "light": "Bright",
+      "danger_level": 1,
+      "ministry_classification": "Wizarding Settlement"
+    }
+  }
+]

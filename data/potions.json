@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "polyjuice_potion",
+    "name": "Polyjuice Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Murky brownish-green",
+      "odor": "Strong earthy herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Allows the drinker to temporarily assume the physical appearance of another person.",
+        "Requires a biological sample from the intended individual.",
+        "Transformation does not alter the drinker's knowledge, voice, or magical ability."
+      ],
+      "observable_signs": [
+        "Rapid physical transformation after consumption.",
+        "Transformation lasts for a limited duration before naturally reversing.",
+        "Poorly brewed batches may produce unstable or incomplete transformations."
+      ],
+      "common_uses": [
+        "Disguise.",
+        "Undercover operations.",
+        "Impersonation."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "Lacewing Flies",
+        "Leeches",
+        "Powdered Bicorn Horn",
+        "Knotgrass",
+        "Fluxweed",
+        "Boomslang Skin",
+        "Biological sample of target"
+      ],
+
+      "forensics": [
+        "Residual traces are commonly found in drinking vessels shortly after use.",
+        "Incomplete transformations often leave temporary physical inconsistencies.",
+        "Recently transformed individuals may leave biological evidence matching their true identity rather than their appearance."
+      ],
+      "distinguishing_features": [
+        "Requires a biological sample from the impersonated individual.",
+        "Does not copy injuries, memories or magical abilities.",
+        "Improper brewing frequently causes visible transformation defects."
+      ],
+      "environmental_effects": [
+        "No significant environmental effects.",
+        "Residual potion may stain containers with a faint brown residue."
+      ],
+      "limitations": [
+        "Cannot permanently alter appearance.",
+        "Fails when used with non-compatible biological material.",
+        "Complex to brew and requires approximately one month."
+      ],
+      "investigator_notes": [
+        "Eyewitness identification alone should never be treated as conclusive evidence when Polyjuice use is suspected.",
+        "DNA or magical identity testing remains more reliable than appearance."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Used biological sample",
+        "Empty vial",
+        "Transformation residue"
+      ],
+      "evidence_destroyed": [
+        "Reliable eyewitness identification"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Very Rare",
+      "noise": "Low",
+      "light": "Low",
+      "danger_level": 5,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "veritaserum",
+    "name": "Veritaserum",
+    "category": "potion",
+
+    "identification": {
+      "color": "Colorless",
+      "odor": "Nearly odorless"
+    },
+
+    "regular": {
+      "overview": [
+        "Powerful truth-inducing potion.",
+        "Encourages the drinker to answer questions truthfully according to their own knowledge."
+      ],
+      "observable_signs": [
+        "The subject responds with unusual openness.",
+        "Resistance becomes noticeably difficult."
+      ],
+      "common_uses": [
+        "Official investigations.",
+        "High-security interrogations.",
+        "Judicial proceedings under Ministry authorization."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "Standard truth-inducing potion ingredients",
+        "Rare magical herbs"
+      ],
+
+      "forensics": [
+        "Usually leaves no obvious physical trace after consumption.",
+        "Potion residue may remain in drinking containers for a limited time."
+      ],
+      "distinguishing_features": [
+        "Compels truthful responses rather than objective facts.",
+        "Cannot force knowledge the subject does not possess.",
+        "Can be resisted or countered by exceptionally skilled witches and wizards."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Highly regulated by the Ministry.",
+        "Not infallible against Occlumency or magical resistance."
+      ],
+      "investigator_notes": [
+        "Statements should still be verified independently, as truthful belief does not always equal factual accuracy."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Interrogation record"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 4,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "felix_felicis",
+    "name": "Felix Felicis",
+    "category": "potion",
+
+    "identification": {
+      "color": "Molten gold",
+      "odor": "Light metallic aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "Temporarily grants extraordinary good fortune.",
+        "Effects vary depending on the amount consumed."
+      ],
+      "observable_signs": [
+        "Consumer displays exceptional confidence.",
+        "Highly improbable events repeatedly favor the drinker."
+      ],
+      "common_uses": [
+        "Critical missions.",
+        "Dangerous negotiations.",
+        "Exceptionally rare emergencies."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "Rare magical ingredients",
+        "Complex catalyst mixture"
+      ],
+
+      "forensics": [
+        "Tiny golden residue may remain inside recently used containers.",
+        "The potion itself leaves little direct physical evidence after consumption."
+      ],
+      "distinguishing_features": [
+        "Does not increase magical power.",
+        "Influences probability rather than guaranteeing success.",
+        "Improper brewing renders the potion ineffective or dangerous."
+      ],
+      "environmental_effects": [
+        "No direct environmental effects."
+      ],
+      "limitations": [
+        "Highly toxic if consumed excessively.",
+        "Extremely difficult and time-consuming to brew."
+      ],
+      "investigator_notes": [
+        "A sequence of highly improbable favorable outcomes may warrant investigation for Felix Felicis use."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Golden residue",
+        "Empty vial"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Very Rare",
+      "noise": "None",
+      "light": "Soft golden shimmer",
+      "danger_level": 4,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "amortentia",
+    "name": "Amortentia",
+    "category": "potion",
+
+    "identification": {
+      "color": "Pearly",
+      "odor": "Smells different to every individual"
+    },
+
+    "regular": {
+      "overview": [
+        "The most powerful love potion known.",
+        "Creates powerful infatuation rather than genuine love."
+      ],
+      "observable_signs": [
+        "Strong emotional fixation on a specific individual.",
+        "Uncharacteristic affectionate behavior.",
+        "Reduced critical judgment toward the target."
+      ],
+      "common_uses": [
+        "Illegal manipulation.",
+        "Romantic coercion.",
+        "Emotional influence."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "Rare magical floral extracts",
+        "Powerful emotional catalysts"
+      ],
+
+      "forensics": [
+        "Residue may remain in drinks for several hours.",
+        "Victims often exhibit sudden behavioral changes with no prior motivation."
+      ],
+      "distinguishing_features": [
+        "Does not create genuine love.",
+        "Effects weaken over time unless repeatedly administered."
+      ],
+      "environmental_effects": [
+        "Produces characteristic spiraling vapor while fresh."
+      ],
+      "limitations": [
+        "Temporary.",
+        "Cannot create authentic emotional bonds."
+      ],
+      "investigator_notes": [
+        "Abrupt personality changes surrounding romantic interests may justify toxicological examination."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Affected beverage"
+      ],
+      "evidence_destroyed": [
+        "Reliable consent"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "Soft pink shimmer",
+      "danger_level": 4,
+      "ministry_classification": "Restricted"
+    }
+  },
+
+  {
+    "id": "draught_of_living_death",
+    "name": "Draught of Living Death",
+    "category": "potion",
+
+    "identification": {
+      "color": "Clear with faint lavender tint",
+      "odor": "Very faint floral scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Places the drinker into an extremely deep, death-like sleep.",
+        "The victim may appear deceased without careful examination."
+      ],
+      "observable_signs": [
+        "No visible movement.",
+        "Extremely slow breathing and heartbeat.",
+        "Victim is almost impossible to awaken naturally."
+      ],
+      "common_uses": [
+        "Advanced potion studies.",
+        "Illegal incapacitation."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "Asphodel",
+        "Wormwood",
+        "Sopophorous Bean",
+        "Valerian",
+        "Other advanced brewing ingredients"
+      ],
+
+      "forensics": [
+        "Victims frequently exhibit detectable but extremely weak vital signs.",
+        "Residue commonly remains inside drinking vessels.",
+        "Incorrect brewing may result in permanent poisoning instead of sleep."
+      ],
+      "distinguishing_features": [
+        "Produces suspended unconsciousness rather than death.",
+        "Can closely resemble certain magical poisons during superficial examination."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Requires advanced brewing skill.",
+        "Improper dosage can prove fatal."
+      ],
+      "investigator_notes": [
+        "Always confirm magical vital signs before declaring an apparently deceased victim dead."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Sleeping victim"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "Restricted"
+    }
+  },
+  {
+    "id": "sleeping_draught",
+    "name": "Sleeping Draught",
+    "category": "potion",
+
+    "identification": {
+      "color": "Pale blue",
+      "odor": "Mild herbal aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "Induces natural magical sleep.",
+        "Generally less potent than the Draught of Living Death."
+      ],
+      "observable_signs": [
+        "Gradual drowsiness after consumption.",
+        "Victim falls asleep peacefully.",
+        "Normal breathing and pulse are maintained."
+      ],
+      "common_uses": [
+        "Treating insomnia.",
+        "Calming distressed patients.",
+        "Medical sedation."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "lavender",
+        "valerian",
+        "sopophorous_bean",
+        "sleeping_herbs"
+      ],
+
+      "forensics": [
+        "Residue is commonly found in drinking containers.",
+        "Victims show no signs of physical struggle after losing consciousness.",
+        "Toxicological examination can distinguish it from stronger sleeping potions."
+      ],
+      "distinguishing_features": [
+        "Produces ordinary sleep rather than suspended animation.",
+        "Victims awaken naturally after sufficient time."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Dosage determines duration.",
+        "Ineffective against some magical sleep disorders."
+      ],
+      "investigator_notes": [
+        "A victim found peacefully asleep should not immediately be assumed to have fallen asleep naturally."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Sleeping victim",
+        "Used container"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "forgetfulness_potion",
+    "name": "Forgetfulness Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Milky white",
+      "odor": "Mint-like aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "Causes temporary memory impairment.",
+        "Often results in difficulty recalling recent events."
+      ],
+      "observable_signs": [
+        "Confusion.",
+        "Difficulty remembering conversations or recent actions.",
+        "Mild disorientation."
+      ],
+      "common_uses": [
+        "Educational demonstrations.",
+        "Memory research.",
+        "Illegal interference with witnesses."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "lethe_river_water",
+        "mistletoe_berries",
+        "standard_memory_herbs"
+      ],
+
+      "forensics": [
+        "Victims usually lose recent memories first.",
+        "Potion residue remains detectable in recently used containers.",
+        "Effects weaken gradually as the potion leaves the body."
+      ],
+      "distinguishing_features": [
+        "Unlike Obliviate, memories often return naturally.",
+        "Produces temporary rather than permanent impairment."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Effectiveness varies between individuals.",
+        "Improper brewing may produce unpredictable memory loss."
+      ],
+      "investigator_notes": [
+        "Witnesses with inconsistent short-term memory should be examined for potion exposure before assuming deception."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Memory impairment"
+      ],
+      "evidence_destroyed": [
+        "Reliable short-term witness testimony"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 3,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "antidote_to_common_poisons",
+    "name": "Antidote to Common Poisons",
+    "category": "potion",
+
+    "identification": {
+      "color": "Light green",
+      "odor": "Fresh herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Neutralizes many common magical and non-magical poisons.",
+        "Frequently stocked by healers and potion masters."
+      ],
+      "observable_signs": [
+        "Poison symptoms gradually diminish.",
+        "Patient's condition stabilizes after administration."
+      ],
+      "common_uses": [
+        "Emergency medical treatment.",
+        "First aid.",
+        "Poison recovery."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "bezoar_extract",
+        "standard_antidotal_herbs",
+        "purified_water"
+      ],
+
+      "forensics": [
+        "Residual antidote may remain in the patient's stomach contents.",
+        "Can partially obscure evidence of the original poison."
+      ],
+      "distinguishing_features": [
+        "Neutralizes many poisons but not every magical toxin.",
+        "Most effective when administered quickly."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Cannot reverse damage already caused by severe poisoning.",
+        "Some rare magical poisons require specialized antidotes."
+      ],
+      "investigator_notes": [
+        "The presence of an antidote should prompt investigators to search for evidence of poisoning, even if symptoms have subsided."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Antidote residue"
+      ],
+      "evidence_destroyed": [
+        "Some poison traces"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "blood_replenishing_potion",
+    "name": "Blood-Replenishing Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Deep crimson",
+      "odor": "Metallic"
+    },
+
+    "regular": {
+      "overview": [
+        "Restores blood lost through injury or illness.",
+        "Widely used in magical hospitals."
+      ],
+      "observable_signs": [
+        "Patient regains strength.",
+        "Symptoms of blood loss improve rapidly."
+      ],
+      "common_uses": [
+        "Treating severe injuries.",
+        "Emergency healing.",
+        "Post-surgical recovery."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "blood_restorative_herbs",
+        "iron_rich_minerals",
+        "healing_catalysts"
+      ],
+
+      "forensics": [
+        "Recent administration may complicate estimation of original blood loss.",
+        "Potion residue is commonly found in medical equipment."
+      ],
+      "distinguishing_features": [
+        "Restores blood volume without healing the underlying wound.",
+        "Usually administered alongside healing spells or potions."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Cannot replace treatment for severe injuries.",
+        "Overuse may cause magical complications."
+      ],
+      "investigator_notes": [
+        "A stabilized victim may originally have lost significantly more blood than the scene suggests."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Medical treatment evidence"
+      ],
+      "evidence_destroyed": [
+        "Accurate assessment of untreated blood loss"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "skele_gro",
+    "name": "Skele-Gro",
+    "category": "potion",
+
+    "identification": {
+      "color": "Bright emerald green",
+      "odor": "Sharp medicinal smell"
+    },
+
+    "regular": {
+      "overview": [
+        "Regrows missing or severely damaged bones.",
+        "The regeneration process is extremely painful."
+      ],
+      "observable_signs": [
+        "Rapid bone regeneration.",
+        "Significant discomfort during treatment.",
+        "Gradual restoration of skeletal structure."
+      ],
+      "common_uses": [
+        "Healing broken or vanished bones.",
+        "Hospital treatment.",
+        "Recovery from severe skeletal injuries."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "bone_regeneration_catalysts",
+        "calcium_rich_magical_minerals",
+        "healing_extracts"
+      ],
+
+      "forensics": [
+        "Recently regenerated bones may exhibit faint residual healing magic.",
+        "Treatment records often explain otherwise improbable recovery."
+      ],
+      "distinguishing_features": [
+        "Regrows bone rather than simply repairing fractures.",
+        "Healing process is considerably more painful than standard healing potions."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Does not repair surrounding soft tissue.",
+        "Requires time for complete regeneration."
+      ],
+      "investigator_notes": [
+        "Recently regenerated bones may appear unusually healthy despite recent severe trauma."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Healing residue",
+        "Medical treatment evidence"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Faint green shimmer",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+  {
+    "id": "wiggenweld_potion",
+    "name": "Wiggenweld Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Clear emerald green",
+      "odor": "Fresh pine and herbs"
+    },
+
+    "regular": {
+      "overview": [
+        "A restorative healing potion used to recover from minor to moderate injuries.",
+        "Commonly carried by healers and field investigators."
+      ],
+      "observable_signs": [
+        "Visible improvement in cuts and bruises.",
+        "Pain gradually subsides.",
+        "Patient regains physical strength."
+      ],
+      "common_uses": [
+        "Treating injuries.",
+        "Emergency first aid.",
+        "Recovery after magical accidents."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "dittany",
+        "healing_herbs",
+        "purified_water",
+        "standard_restorative_catalysts"
+      ],
+
+      "forensics": [
+        "Fresh healing residue may remain on recently treated wounds.",
+        "Can partially obscure the age of injuries during examination."
+      ],
+      "distinguishing_features": [
+        "Accelerates natural healing rather than regenerating lost tissue.",
+        "Less potent than highly specialized healing potions."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Cannot regenerate missing limbs or organs.",
+        "Most effective when administered soon after injury."
+      ],
+      "investigator_notes": [
+        "Recently healed wounds may appear significantly older than they actually are."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Healing residue",
+        "Used potion vial"
+      ],
+      "evidence_destroyed": [
+        "Visible wound severity"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "Soft green glow",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "pepperup_potion",
+    "name": "Pepperup Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Bright orange",
+      "odor": "Strong peppery aroma"
+    },
+
+    "regular": {
+      "overview": [
+        "Cures common magical colds and chills.",
+        "Temporarily warms the drinker's body."
+      ],
+      "observable_signs": [
+        "Steam emerges from the ears for a short period.",
+        "Cold symptoms quickly disappear.",
+        "Body temperature noticeably increases."
+      ],
+      "common_uses": [
+        "Treating colds.",
+        "Recovering from cold environments.",
+        "General magical healthcare."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "pepper_extract",
+        "warming_herbs",
+        "standard_restorative_base"
+      ],
+
+      "forensics": [
+        "Characteristic steam emission can be observed shortly after consumption.",
+        "Residual warming magic may linger briefly around the drinker."
+      ],
+      "distinguishing_features": [
+        "Unique ear-steam effect distinguishes it from most restorative potions.",
+        "Provides warmth in addition to medical benefits."
+      ],
+      "environmental_effects": [
+        "Produces harmless steam around the drinker."
+      ],
+      "limitations": [
+        "Only treats relatively minor illnesses.",
+        "Cannot cure severe magical diseases."
+      ],
+      "investigator_notes": [
+        "Residual body warmth may affect estimates of time spent in cold environments."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Steam residue",
+        "Potion residue"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "wolfsbane_potion",
+    "name": "Wolfsbane Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Smoky blue",
+      "odor": "Extremely bitter herbal scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Allows a werewolf to retain their human mind during transformation.",
+        "Does not prevent the physical transformation."
+      ],
+      "observable_signs": [
+        "No visible effect until the full moon.",
+        "Transformed werewolf behaves rationally if the potion was brewed correctly."
+      ],
+      "common_uses": [
+        "Managing lycanthropy.",
+        "Medical treatment for werewolves."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "aconite",
+        "wolfsbane",
+        "rare_stabilizing_herbs"
+      ],
+
+      "forensics": [
+        "Potion residue may be found in drinking containers before a full moon.",
+        "Behavior during transformation is a strong indicator of successful administration."
+      ],
+      "distinguishing_features": [
+        "Controls the mind rather than suppressing transformation.",
+        "Requires exceptional brewing precision."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Must be consumed shortly before transformation.",
+        "Improper brewing may render it ineffective."
+      ],
+      "investigator_notes": [
+        "Evidence of organized potion preparation near the full moon may indicate a cooperative werewolf rather than malicious intent."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Medical treatment records"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "None",
+      "light": "None",
+      "danger_level": 3,
+      "ministry_classification": "Regulated"
+    }
+  },
+
+  {
+    "id": "strengthening_solution",
+    "name": "Strengthening Solution",
+    "category": "potion",
+
+    "identification": {
+      "color": "Dark crimson",
+      "odor": "Earthy mineral scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Temporarily enhances physical strength and endurance.",
+        "Frequently used during recovery from weakness."
+      ],
+      "observable_signs": [
+        "Noticeable increase in physical capability.",
+        "Improved stamina for a limited duration."
+      ],
+      "common_uses": [
+        "Medical recovery.",
+        "Heavy physical labor.",
+        "Athletic training."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "strengthening_herbs",
+        "iron_rich_minerals",
+        "magical_root_extract"
+      ],
+
+      "forensics": [
+        "May explain unexpectedly powerful physical actions by an otherwise weak individual.",
+        "Residual potion can remain in recently used containers."
+      ],
+      "distinguishing_features": [
+        "Enhances existing strength rather than healing injuries.",
+        "Effects diminish naturally after several hours."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Temporary effect.",
+        "Excessive use may lead to physical exhaustion afterward."
+      ],
+      "investigator_notes": [
+        "Physical evidence at a crime scene should be evaluated alongside the possibility of temporary magical enhancement."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Enhanced physical evidence"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "None",
+      "light": "Soft red shimmer",
+      "danger_level": 2,
+      "ministry_classification": "Legal"
+    }
+  },
+
+  {
+    "id": "wideye_potion",
+    "name": "Wideye Potion",
+    "category": "potion",
+
+    "identification": {
+      "color": "Bright turquoise",
+      "odor": "Sharp minty scent"
+    },
+
+    "regular": {
+      "overview": [
+        "Prevents sleep and restores alertness.",
+        "Often used to combat magical drowsiness."
+      ],
+      "observable_signs": [
+        "Increased alertness.",
+        "Dilated pupils.",
+        "Reduced signs of fatigue."
+      ],
+      "common_uses": [
+        "Night watch.",
+        "Counteracting sleeping potions.",
+        "Long investigative shifts."
+      ]
+    },
+
+    "expert": {
+      "ingredients": [
+        "wolfsbane",
+        "standard_stimulant_herbs",
+        "peppermint_extract"
+      ],
+
+      "forensics": [
+        "Recent use may mask natural fatigue during witness interviews.",
+        "Residual stimulant magic can be detected shortly after consumption."
+      ],
+      "distinguishing_features": [
+        "Promotes wakefulness without significantly increasing physical strength.",
+        "Can counter mild magical sleep effects."
+      ],
+      "environmental_effects": [
+        "None."
+      ],
+      "limitations": [
+        "Temporary effect.",
+        "Cannot replace genuine rest indefinitely."
+      ],
+      "investigator_notes": [
+        "Witnesses remaining unusually alert after prolonged activity may have consumed a stimulant potion."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Potion residue",
+        "Residual stimulant magic"
+      ],
+      "evidence_destroyed": [
+        "Observable fatigue"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "None",
+      "light": "Faint blue shimmer",
+      "danger_level": 1,
+      "ministry_classification": "Legal"
+    }
+  }
+
+]

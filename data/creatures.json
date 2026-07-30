@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "owl",
+    "name": "Owl",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Faint musky feather scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A magical world's primary messenger bird.",
+        "Highly intelligent and capable of locating recipients over long distances.",
+        "Domesticated owls are common throughout Britain."
+      ],
+      "observable_signs": [
+        "Molted feathers near roosting locations.",
+        "Scratch marks on windowsills or perches.",
+        "Packages or letters delivered without human intervention."
+      ],
+      "common_uses": [
+        "Mail delivery.",
+        "Transporting small parcels.",
+        "Companionship."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Feathers can often be matched to specific owl species.",
+        "Talon impressions may indicate package size and weight.",
+        "Droppings frequently contain identifiable prey remains."
+      ],
+      "distinguishing_features": [
+        "Unlike ordinary birds, trained owls reliably locate intended recipients without directions.",
+        "Usually avoids attacking humans unless threatened."
+      ],
+      "environmental_effects": [
+        "Accumulated pellets and droppings beneath frequent roosts.",
+        "Minor disturbance to nearby wildlife."
+      ],
+      "limitations": [
+        "Can be intercepted during delivery.",
+        "Large or hazardous cargo cannot be transported."
+      ],
+      "investigator_notes": [
+        "Fresh feathers near windows or chimneys may indicate recent owl correspondence."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Feathers",
+        "Droppings",
+        "Talon marks",
+        "Owl pellets"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "Domestic Creature"
+    }
+  },
+
+  {
+    "id": "kneazle",
+    "name": "Kneazle",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Clean feline musk"
+    },
+
+    "regular": {
+      "overview": [
+        "An intelligent feline magical creature with exceptional instincts.",
+        "Known for detecting suspicious or untrustworthy individuals.",
+        "Frequently kept as a companion."
+      ],
+      "observable_signs": [
+        "Cat-like footprints.",
+        "Tufts of dense fur.",
+        "Persistent attention toward suspicious individuals."
+      ],
+      "common_uses": [
+        "Companionship.",
+        "Guarding homes.",
+        "Detecting deception."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Fur samples resemble those of ordinary cats but contain magical residue.",
+        "Scratch marks tend to be deeper than those left by domestic cats."
+      ],
+      "distinguishing_features": [
+        "Displays unusually high intelligence.",
+        "Often reacts aggressively toward disguised or deceptive individuals."
+      ],
+      "environmental_effects": [
+        "Territorial scent markings.",
+        "Occasional claw damage to wooden surfaces."
+      ],
+      "limitations": [
+        "Can be stubborn and difficult to train.",
+        "Does not obey every command."
+      ],
+      "investigator_notes": [
+        "An agitated Kneazle may indicate hidden magical disguises or suspicious behavior nearby."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Fur",
+        "Claw marks",
+        "Footprints",
+        "Scent markings"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Domestic Creature"
+    }
+  },
+
+  {
+    "id": "niffler",
+    "name": "Niffler",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Earthy soil scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A burrowing creature attracted to shiny objects.",
+        "Frequently causes theft-like incidents by collecting valuables."
+      ],
+      "observable_signs": [
+        "Missing jewelry or coins.",
+        "Fresh burrows.",
+        "Scattered valuables near tunnels."
+      ],
+      "common_uses": [
+        "Treasure hunting.",
+        "Locating buried valuables."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Burrows often contain stolen metallic objects.",
+        "Claw marks are narrow and adapted for digging.",
+        "Nest sites frequently contain mixed collections of valuables."
+      ],
+      "distinguishing_features": [
+        "Targets valuable objects rather than food.",
+        "Burrowing patterns are highly organized."
+      ],
+      "environmental_effects": [
+        "Collapsed soil.",
+        "Damaged gardens.",
+        "Underground tunnels."
+      ],
+      "limitations": [
+        "Can be distracted by new shiny objects.",
+        "Poor swimmer."
+      ],
+      "investigator_notes": [
+        "A theft without forced entry may have been committed by a Niffler rather than a human suspect."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Burrows",
+        "Claw marks",
+        "Loose soil",
+        "Hidden stash"
+      ],
+      "evidence_destroyed": [
+        "Original placement of valuables"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "Controlled Creature"
+    }
+  },
+
+  {
+    "id": "pixie",
+    "name": "Pixie",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Fresh woodland scent"
+    },
+
+    "regular": {
+      "overview": [
+        "A tiny, mischievous magical creature known for causing chaos.",
+        "Often acts in groups."
+      ],
+      "observable_signs": [
+        "Objects moved unexpectedly.",
+        "Small blue flashes.",
+        "High-pitched laughter."
+      ],
+      "common_uses": [
+        "Primarily regarded as pests.",
+        "Occasionally studied in magical creature research."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Minor magical residue is often scattered throughout affected rooms.",
+        "Damage is widespread but generally superficial."
+      ],
+      "distinguishing_features": [
+        "Prefers mischief over direct violence.",
+        "Usually operates in swarms."
+      ],
+      "environmental_effects": [
+        "Displaced furniture.",
+        "Broken glass.",
+        "Scattered objects."
+      ],
+      "limitations": [
+        "Easily contained by experienced witches and wizards.",
+        "Poor physical endurance."
+      ],
+      "investigator_notes": [
+        "Random disorder without signs of theft often points toward Pixie activity rather than burglary."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Magical residue",
+        "Scattered objects",
+        "Broken decorations"
+      ],
+      "evidence_destroyed": [
+        "Organized crime scenes"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "High",
+      "light": "Low",
+      "danger_level": 2,
+      "ministry_classification": "Pest Creature"
+    }
+  },
+
+  {
+    "id": "acromantula",
+    "name": "Acromantula",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Damp earth and decay"
+    },
+
+    "regular": {
+      "overview": [
+        "An enormous intelligent spider capable of human speech.",
+        "Extremely dangerous and highly territorial."
+      ],
+      "observable_signs": [
+        "Massive webs.",
+        "Large venomous bite victims.",
+        "Oversized spider tracks."
+      ],
+      "common_uses": [
+        "None; classified as highly dangerous."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Venom residue can persist for several days.",
+        "Silk fibers are exceptionally strong and chemically distinct.",
+        "Large quantities of prey remains accumulate near nests."
+      ],
+      "distinguishing_features": [
+        "Produces webs far stronger than ordinary spiders.",
+        "Capable of coordinated group hunting.",
+        "Possesses human-level intelligence."
+      ],
+      "environmental_effects": [
+        "Dense web-covered areas.",
+        "Rapid decline of local wildlife.",
+        "Heavy forest disturbance."
+      ],
+      "limitations": [
+        "Generally avoids open spaces.",
+        "Fire presents a significant threat."
+      ],
+      "investigator_notes": [
+        "Victims wrapped in oversized silk cocoons are a near-certain indicator of Acromantula involvement."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Webbing",
+        "Venom",
+        "Large footprints",
+        "Egg sacs",
+        "Prey remains"
+      ],
+      "evidence_destroyed": [
+        "Small physical evidence trapped within webs"
+      ],
+      "counter_spells": [
+        "Incendio"
+      ],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+  {
+    "id": "basilisk",
+    "name": "Basilisk",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Strong reptilian musk"
+    },
+
+    "regular": {
+      "overview": [
+        "An enormous magical serpent bred through Dark Magic.",
+        "Its gaze is instantly fatal under direct eye contact.",
+        "Possesses extremely venomous fangs."
+      ],
+      "observable_signs": [
+        "Large serpentine tracks.",
+        "Victims found with no visible external injuries.",
+        "Shed snake skin of extraordinary size.",
+        "Unusual silence among nearby wildlife."
+      ],
+      "common_uses": [
+        "None; classified as an uncontrollable Dark creature."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Victims killed by direct eye contact often show no signs of physical trauma.",
+        "Venom remains chemically stable for long periods.",
+        "Shed skin may retain traces of ancient magical energy."
+      ],
+      "distinguishing_features": [
+        "Only creature known to kill through direct eye contact alone.",
+        "Venom destroys most magical healing attempts.",
+        "Can understand Parseltongue commands."
+      ],
+      "environmental_effects": [
+        "Nearby wildlife abandons its territory.",
+        "Tunnel systems may show scrape marks from its immense body."
+      ],
+      "limitations": [
+        "Cannot kill by gaze if direct eye contact is prevented.",
+        "Generally remains confined to enclosed passageways."
+      ],
+      "investigator_notes": [
+        "If multiple victims display no wounds yet die instantly, investigators should immediately consider a Basilisk encounter and avoid direct visual contact."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Shed skin",
+        "Venom",
+        "Massive tracks",
+        "Scrape marks"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Extremely Rare",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+
+  {
+    "id": "werewolf",
+    "name": "Werewolf",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Wet animal fur"
+    },
+
+    "regular": {
+      "overview": [
+        "A human afflicted with lycanthropy who transforms during the full moon.",
+        "Highly dangerous while transformed unless treated with Wolfsbane Potion."
+      ],
+      "observable_signs": [
+        "Large wolf-like footprints.",
+        "Deep claw and bite wounds.",
+        "Signs of violent struggle.",
+        "Transformation occurs only during the full moon."
+      ],
+      "common_uses": [
+        "None; transformation is an involuntary condition."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Bite wounds may transmit lycanthropy.",
+        "Hair samples contain both human and magical characteristics.",
+        "Victims are frequently attacked rather than consumed."
+      ],
+      "distinguishing_features": [
+        "Transforms only during the full moon.",
+        "Unlike ordinary wolves, targets humans preferentially."
+      ],
+      "environmental_effects": [
+        "Heavy damage to vegetation during pursuit.",
+        "Animal populations often flee the surrounding area."
+      ],
+      "limitations": [
+        "Transformation is time-dependent.",
+        "Wolfsbane Potion allows the transformed individual to retain their human mind."
+      ],
+      "investigator_notes": [
+        "Compare attack dates with lunar phases before ruling out werewolf involvement."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Hair",
+        "Blood",
+        "Footprints",
+        "Bite marks",
+        "Claw marks"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [
+        "wolfsbane_potion"
+      ],
+      "rarity": "Rare",
+      "noise": "High",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+
+  {
+    "id": "dementor",
+    "name": "Dementor",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Cold damp decay"
+    },
+
+    "regular": {
+      "overview": [
+        "A Dark creature that feeds on positive emotions.",
+        "Its presence induces despair and extreme cold.",
+        "Capable of performing the Dementor's Kiss."
+      ],
+      "observable_signs": [
+        "Sudden drop in temperature.",
+        "Frost forming indoors.",
+        "Victims experiencing hopelessness or panic.",
+        "Silence among nearby animals."
+      ],
+      "common_uses": [
+        "Historically employed as prison guards by the Ministry."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves little physical evidence.",
+        "Victims often retain severe psychological trauma.",
+        "Localized unexplained frost may persist briefly after departure."
+      ],
+      "distinguishing_features": [
+        "Produces emotional rather than physical damage.",
+        "Can remove a person's soul through the Dementor's Kiss."
+      ],
+      "environmental_effects": [
+        "Rapid cooling of the surrounding area.",
+        "Suppression of nearby plant and animal activity."
+      ],
+      "limitations": [
+        "Repelled by a successfully cast Patronus Charm.",
+        "Cannot feed on individuals without positive emotions."
+      ],
+      "investigator_notes": [
+        "A crime scene lacking physical evidence but associated with overwhelming despair may indicate Dementor activity."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual cold",
+        "Psychological trauma",
+        "Localized frost"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [
+        "Expecto Patronum"
+      ],
+      "related_entities": [],
+      "rarity": "Very Rare",
+      "noise": "Low",
+      "light": "Darkness",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+
+  {
+    "id": "inferius",
+    "name": "Inferius",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Rotting flesh"
+    },
+
+    "regular": {
+      "overview": [
+        "A dead body magically animated by a Dark wizard.",
+        "Acts solely according to magical commands."
+      ],
+      "observable_signs": [
+        "Unnatural movement.",
+        "Visible decomposition.",
+        "Lack of independent behavior.",
+        "Cold, rigid body."
+      ],
+      "common_uses": [
+        "Guarding hidden locations.",
+        "Carrying out simple commands."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Dark magical residue concentrates throughout the body.",
+        "Cause of death predates animation.",
+        "Physical injuries after animation may not produce normal bleeding."
+      ],
+      "distinguishing_features": [
+        "Not a living creature.",
+        "Cannot think independently.",
+        "Unaffected by fear or pain."
+      ],
+      "environmental_effects": [
+        "Contaminates enclosed areas with decay.",
+        "Often found near standing water or concealed chambers."
+      ],
+      "limitations": [
+        "Fire is highly effective.",
+        "Requires ongoing magical control or prior commands."
+      ],
+      "investigator_notes": [
+        "Determine whether injuries occurred before or after death to distinguish homicide from Inferius animation."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Dark magical residue",
+        "Decomposed tissue",
+        "Drag marks"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [
+        "Incendio"
+      ],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+
+  {
+    "id": "boggart",
+    "name": "Boggart",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Dusty stale air"
+    },
+
+    "regular": {
+      "overview": [
+        "A shape-shifting creature that assumes the appearance of an observer's greatest fear.",
+        "Typically inhabits dark, enclosed spaces."
+      ],
+      "observable_signs": [
+        "Different witnesses report different appearances.",
+        "Object movement inside cupboards, wardrobes or confined spaces.",
+        "Sudden fear without an obvious cause."
+      ],
+      "common_uses": [
+        "None; generally considered a household magical pest."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Leaves minimal physical evidence.",
+        "Witness accounts often conflict because each observer sees a different form.",
+        "Weak magical residue may remain inside its hiding place."
+      ],
+      "distinguishing_features": [
+        "Never possesses a single true visible form while observed.",
+        "Transforms according to the observer's greatest fear."
+      ],
+      "environmental_effects": [
+        "Usually confined to enclosed locations.",
+        "May discourage repeated use of affected rooms."
+      ],
+      "limitations": [
+        "Can be neutralized with the Riddikulus spell.",
+        "Less effective against groups observing it simultaneously."
+      ],
+      "investigator_notes": [
+        "Conflicting eyewitness descriptions should not automatically be dismissed if a Boggart is suspected."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Residual fear magic",
+        "Witness testimony"
+      ],
+      "evidence_destroyed": [
+        "Reliable visual identification"
+      ],
+      "counter_spells": [
+        "Riddikulus"
+      ],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Low",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "XX"
+    }
+  },
+  {
+    "id": "hippogriff",
+    "name": "Hippogriff",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Fresh feathers and damp earth"
+    },
+
+    "regular": {
+      "overview": [
+        "A proud magical creature with the front half of a giant eagle and the hindquarters of a horse.",
+        "Highly intelligent and extremely sensitive to respect and etiquette."
+      ],
+      "observable_signs": [
+        "Large talon prints transitioning into hoofprints.",
+        "Long feathers near nesting or landing sites.",
+        "Deep claw marks on trees or rocky ledges."
+      ],
+      "common_uses": [
+        "Transportation.",
+        "Handling by trained magical creature experts.",
+        "Occasional use in official Ministry operations."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Feathers retain faint magical residue for several days.",
+        "Talon wounds are significantly deeper than ordinary bird attacks.",
+        "Landing sites often contain both feathers and hoof impressions."
+      ],
+      "distinguishing_features": [
+        "Produces both avian and equine tracks.",
+        "Attacks are generally defensive rather than predatory.",
+        "Usually responds aggressively only after perceived disrespect."
+      ],
+      "environmental_effects": [
+        "Large nesting areas on cliffs or open meadows.",
+        "Damage to vegetation from powerful takeoffs and landings."
+      ],
+      "limitations": [
+        "Must be approached respectfully.",
+        "Difficult to domesticate without experienced handling."
+      ],
+      "investigator_notes": [
+        "Evidence of a Hippogriff attack should be evaluated alongside witness behavior, as many incidents result from provoking the creature."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Feathers",
+        "Hoofprints",
+        "Talon marks",
+        "Nest materials"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "High",
+      "light": "None",
+      "danger_level": 3,
+      "ministry_classification": "XXX"
+    }
+  },
+
+  {
+    "id": "thestral",
+    "name": "Thestral",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Moist earth and damp leather"
+    },
+
+    "regular": {
+      "overview": [
+        "A winged horse visible only to those who have witnessed and understood death.",
+        "Intelligent, gentle when properly handled, and highly skilled at navigation."
+      ],
+      "observable_signs": [
+        "Hoofprints appearing without an obvious source.",
+        "Objects moving seemingly on their own.",
+        "Wing impressions in soft ground."
+      ],
+      "common_uses": [
+        "Transportation.",
+        "Pulling enchanted carriages.",
+        "Long-distance navigation."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Feathers are absent despite winged flight.",
+        "Hoofprints often appear without corresponding visual sightings.",
+        "Wing drag marks may accompany hoofprints in muddy terrain."
+      ],
+      "distinguishing_features": [
+        "Invisible to many observers.",
+        "Leaves perfectly ordinary physical evidence despite remaining unseen."
+      ],
+      "environmental_effects": [
+        "Minimal disturbance to surrounding wildlife.",
+        "Frequently nests in secluded forests."
+      ],
+      "limitations": [
+        "Visibility depends on the observer, not the creature.",
+        "Generally avoids crowded locations."
+      ],
+      "investigator_notes": [
+        "Invisible movement combined with unexplained hoofprints should prompt consideration of Thestral activity."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Hoofprints",
+        "Wing impressions",
+        "Nest materials"
+      ],
+      "evidence_destroyed": [
+        "Reliable eyewitness identification"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "XXX"
+    }
+  },
+
+  {
+    "id": "unicorn",
+    "name": "Unicorn",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Fresh wildflowers"
+    },
+
+    "regular": {
+      "overview": [
+        "A rare and majestic magical horse with a single horn.",
+        "Known for its purity and powerful magical properties."
+      ],
+      "observable_signs": [
+        "Elegant hoofprints.",
+        "Silver-white hairs caught on vegetation.",
+        "Occasional traces of silvery blood after injury."
+      ],
+      "common_uses": [
+        "Source of valuable magical materials.",
+        "Protected magical wildlife."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Unicorn hair possesses strong magical signatures.",
+        "Silver blood remains magically active for extended periods.",
+        "Horn scrape marks may be found on trees."
+      ],
+      "distinguishing_features": [
+        "Silver blood is unique among known magical creatures.",
+        "Generally avoids humans unless trust has been established."
+      ],
+      "environmental_effects": [
+        "Healthy forest ecosystems often surround Unicorn habitats.",
+        "Minimal ecological disturbance."
+      ],
+      "limitations": [
+        "Extremely shy.",
+        "Difficult to approach without startling."
+      ],
+      "investigator_notes": [
+        "Evidence of Unicorn blood should immediately trigger investigation for illegal hunting or Dark Magic."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Unicorn hair",
+        "Silver blood",
+        "Hoofprints",
+        "Horn scrape marks"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Low",
+      "light": "Soft silver glow",
+      "danger_level": 1,
+      "ministry_classification": "XXXX"
+    }
+  },
+
+  {
+    "id": "centaur",
+    "name": "Centaur",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Woodland earth and horse"
+    },
+
+    "regular": {
+      "overview": [
+        "An intelligent magical being with the upper body of a human and the lower body of a horse.",
+        "Highly skilled in astronomy, healing, and archery."
+      ],
+      "observable_signs": [
+        "Large hoofprints.",
+        "Arrow impacts.",
+        "Well-maintained forest trails.",
+        "Campfire remains."
+      ],
+      "common_uses": [
+        "Forest stewardship.",
+        "Astronomical observation.",
+        "Healing practices."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Arrow shafts are often expertly crafted.",
+        "Hoofprints resemble those of horses but are commonly accompanied by human campsite evidence.",
+        "Minimal unnecessary environmental damage."
+      ],
+      "distinguishing_features": [
+        "Uses sophisticated tools and weapons.",
+        "Displays advanced intelligence comparable to humans."
+      ],
+      "environmental_effects": [
+        "Carefully maintained forest territories.",
+        "Minimal disruption to wildlife."
+      ],
+      "limitations": [
+        "Generally avoids involvement in human affairs.",
+        "Highly protective of its territory."
+      ],
+      "investigator_notes": [
+        "Evidence suggesting Centaur involvement should not automatically imply hostility, as defensive action is far more common than aggression."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Hoofprints",
+        "Arrowheads",
+        "Campfire remains",
+        "Broken arrows"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 2,
+      "ministry_classification": "XXXX"
+    }
+  },
+
+  {
+    "id": "dragon",
+    "name": "Dragon",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Smoke and sulfur"
+    },
+
+    "regular": {
+      "overview": [
+        "An enormous fire-breathing magical reptile.",
+        "Among the most dangerous and heavily regulated magical creatures."
+      ],
+      "observable_signs": [
+        "Massive claw prints.",
+        "Scorched vegetation.",
+        "Burned stone.",
+        "Large broken trees."
+      ],
+      "common_uses": [
+        "None in the wild.",
+        "Highly regulated breeding and conservation."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Dragon fire leaves magical burn residue distinct from ordinary fire.",
+        "Scales and shed claws may retain powerful magical properties.",
+        "Claw marks often penetrate solid rock."
+      ],
+      "distinguishing_features": [
+        "Capable of sustained magical fire breath.",
+        "Immense physical strength far exceeds most magical creatures."
+      ],
+      "environmental_effects": [
+        "Large burn zones.",
+        "Collapsed terrain.",
+        "Long-term habitat destruction near nesting areas."
+      ],
+      "limitations": [
+        "Requires vast territory.",
+        "Different species exhibit different temperaments and elemental abilities."
+      ],
+      "investigator_notes": [
+        "Magically scorched terrain and enormous claw marks are strong indicators of Dragon activity rather than conventional arson."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Dragon scales",
+        "Claw marks",
+        "Fire residue",
+        "Burned vegetation",
+        "Eggshell fragments"
+      ],
+      "evidence_destroyed": [
+        "Combustible evidence",
+        "Biological traces"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Very High",
+      "light": "Intense firelight",
+      "danger_level": 5,
+      "ministry_classification": "XXXXX"
+    }
+  },
+  {
+    "id": "phoenix",
+    "name": "Phoenix",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Warm incense and fresh rain"
+    },
+
+    "regular": {
+      "overview": [
+        "An exceptionally rare magical bird renowned for its cyclical rebirth.",
+        "Possesses remarkable healing abilities through its tears.",
+        "Known for unwavering loyalty to those it chooses."
+      ],
+      "observable_signs": [
+        "Brilliant scarlet and gold feathers.",
+        "Small piles of ash following rebirth.",
+        "Unexplained recovery from severe injuries nearby."
+      ],
+      "common_uses": [
+        "Healing.",
+        "Companionship.",
+        "Transporting trusted individuals."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Phoenix feathers retain powerful magical signatures for extended periods.",
+        "Ash collected immediately after rebirth contains residual life magic.",
+        "Healing tears may leave restorative magical residue on wounds."
+      ],
+      "distinguishing_features": [
+        "Only known bird capable of repeated rebirth through fire.",
+        "Its song produces calming psychological effects."
+      ],
+      "environmental_effects": [
+        "Minor scorch marks surrounding rebirth sites.",
+        "No lasting ecological damage."
+      ],
+      "limitations": [
+        "Cannot be domesticated through force.",
+        "Rarely intervenes without reason."
+      ],
+      "investigator_notes": [
+        "Unexpected miraculous recoveries or unexplained piles of magical ash may indicate recent Phoenix activity."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Phoenix feather",
+        "Magical ash",
+        "Healing residue"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Extremely Rare",
+      "noise": "Medium",
+      "light": "Brilliant golden glow",
+      "danger_level": 1,
+      "ministry_classification": "XXXX"
+    }
+  },
+
+  {
+    "id": "house_elf",
+    "name": "House-Elf",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Fresh laundry and hearth smoke"
+    },
+
+    "regular": {
+      "overview": [
+        "A small magical being possessing powerful innate magic.",
+        "Traditionally bound to serve wizarding households."
+      ],
+      "observable_signs": [
+        "Objects moving without visible assistance.",
+        "Sudden magical transportation.",
+        "Meticulously cleaned or organized environments."
+      ],
+      "common_uses": [
+        "Domestic service.",
+        "Cooking.",
+        "Cleaning.",
+        "Household maintenance."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Elf magic leaves magical residue distinct from wand magic.",
+        "Apparition-like transport leaves localized magical disturbances.",
+        "Household tasks may be completed without human fingerprints."
+      ],
+      "distinguishing_features": [
+        "Can perform magic without a wand.",
+        "Can bypass many magical protections that restrict wizard Apparition."
+      ],
+      "environmental_effects": [
+        "Exceptionally clean environments.",
+        "Minimal physical evidence of routine activity."
+      ],
+      "limitations": [
+        "Traditionally bound by magical obligations.",
+        "Power often limited by magical contracts or ownership."
+      ],
+      "investigator_notes": [
+        "A room that appears impossibly clean despite recent activity may have been maintained by a House-Elf."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Elf magic residue",
+        "Household disturbances"
+      ],
+      "evidence_destroyed": [
+        "Fingerprints",
+        "Dust patterns"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Low",
+      "light": "Brief magical flash",
+      "danger_level": 2,
+      "ministry_classification": "Being"
+    }
+  },
+
+  {
+    "id": "grindylow",
+    "name": "Grindylow",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Stagnant pond water"
+    },
+
+    "regular": {
+      "overview": [
+        "A small aggressive aquatic creature inhabiting freshwater.",
+        "Known for dragging prey beneath the surface."
+      ],
+      "observable_signs": [
+        "Disturbed water.",
+        "Slimy claw marks on rocks or docks.",
+        "Victims pulled toward deep water."
+      ],
+      "common_uses": [
+        "None; naturally hostile."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Green slime commonly remains on nearby surfaces.",
+        "Victims often exhibit long claw scratches rather than bite wounds.",
+        "Nests contain aquatic vegetation and bones."
+      ],
+      "distinguishing_features": [
+        "Highly adapted to underwater ambush.",
+        "Poor mobility on land."
+      ],
+      "environmental_effects": [
+        "Reduced fish populations.",
+        "Disturbed aquatic vegetation."
+      ],
+      "limitations": [
+        "Rarely ventures far from water.",
+        "Less dangerous in shallow environments."
+      ],
+      "investigator_notes": [
+        "Evidence leading into water accompanied by slime and claw marks strongly suggests Grindylow involvement."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Green slime",
+        "Claw marks",
+        "Aquatic nests",
+        "Water disturbances"
+      ],
+      "evidence_destroyed": [
+        "Footprints near shorelines"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Common",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 3,
+      "ministry_classification": "XX"
+    }
+  },
+
+  {
+    "id": "blast_ended_skrewt",
+    "name": "Blast-Ended Skrewt",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Burnt sulfur"
+    },
+
+    "regular": {
+      "overview": [
+        "A dangerous hybrid magical creature created through magical breeding.",
+        "Propels itself using explosive blasts from its rear."
+      ],
+      "observable_signs": [
+        "Scorch marks.",
+        "Cracked ground.",
+        "Burned vegetation.",
+        "Explosive movement trails."
+      ],
+      "common_uses": [
+        "None; primarily encountered in controlled research or illegal breeding."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Blast residue differs from spell-created fire.",
+        "Shell fragments may be found near molting sites.",
+        "Burn patterns often appear in short repeated intervals."
+      ],
+      "distinguishing_features": [
+        "Movement is powered by explosive propulsion.",
+        "Highly unpredictable behavior."
+      ],
+      "environmental_effects": [
+        "Localized burn damage.",
+        "Disrupted soil and vegetation."
+      ],
+      "limitations": [
+        "Poor maneuverability in confined spaces.",
+        "Difficult to breed and control."
+      ],
+      "investigator_notes": [
+        "Repeated short explosions without spell residue may indicate Blast-Ended Skrewt activity."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Blast residue",
+        "Scorch marks",
+        "Shell fragments"
+      ],
+      "evidence_destroyed": [
+        "Fragile physical evidence"
+      ],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Rare",
+      "noise": "Very High",
+      "light": "Bright orange flashes",
+      "danger_level": 4,
+      "ministry_classification": "XXX"
+    }
+  },
+
+  {
+    "id": "jarvey",
+    "name": "Jarvey",
+    "category": "creature",
+
+    "identification": {
+      "odor": "Dry earth and fur"
+    },
+
+    "regular": {
+      "overview": [
+        "A highly intelligent ferret-like magical creature capable of human speech.",
+        "Frequently communicates through short, rude remarks."
+      ],
+      "observable_signs": [
+        "Small burrow entrances.",
+        "Tiny claw prints.",
+        "Witnesses reporting sarcastic or insulting voices."
+      ],
+      "common_uses": [
+        "None; generally lives independently in the wild."
+      ]
+    },
+
+    "expert": {
+      "forensics": [
+        "Burrows often contain small stolen objects.",
+        "Tracks resemble those of ordinary ferrets but are slightly larger.",
+        "Hair samples contain faint magical residue."
+      ],
+      "distinguishing_features": [
+        "Unlike ordinary ferrets, capable of limited human speech.",
+        "Prefers verbal harassment over physical confrontation."
+      ],
+      "environmental_effects": [
+        "Small tunnel networks.",
+        "Minor disturbance to gardens and fields."
+      ],
+      "limitations": [
+        "Physically small.",
+        "Avoids direct confrontation with larger creatures."
+      ],
+      "investigator_notes": [
+        "Reports of unseen voices combined with small burrows should not immediately be dismissed as ghosts or poltergeists."
+      ]
+    },
+
+    "engine": {
+      "evidence_created": [
+        "Fur",
+        "Burrows",
+        "Small claw prints",
+        "Stolen trinkets"
+      ],
+      "evidence_destroyed": [],
+      "counter_spells": [],
+      "related_entities": [],
+      "rarity": "Uncommon",
+      "noise": "Medium",
+      "light": "None",
+      "danger_level": 1,
+      "ministry_classification": "XX"
+    }
+  }
+
+]
