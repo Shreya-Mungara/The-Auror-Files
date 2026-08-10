@@ -65,6 +65,26 @@ def get_dictionary():
         all_entities.append(entity.dict() if hasattr(entity, 'dict') else entity)
     return {"entities": all_entities}
 
+from fastapi import Request
+import re
+
+@app.middleware("http")
+async def normalize_session_id_middleware(request: Request, call_next):
+    path = request.url.path
+    # This regex matches "/api/game/{session_id}/..." in the URL path
+    match = re.match(r"^(/api/game/)([^/]+)(/.*)?$", path)
+    if match:
+        prefix, session_id, suffix = match.groups()
+        # Rebuild the path with the session_id converted to lowercase
+        lower_session_id = session_id.lower()
+        if session_id != lower_session_id:
+            # Mutate the scope path so FastAPI routes it to the lowercase version
+            new_path = f"{prefix}{lower_session_id}{suffix or ''}"
+            request.scope["path"] = new_path
+            
+    response = await call_next(request)
+    return response
+
 @app.on_event("startup")
 def startup_event():
     # Initialize the Knowledge Graph memory on server boot
